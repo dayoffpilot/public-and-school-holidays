@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it like this."
+title: "Public and school holidays as open data"
+type: dataset
+authors:
+  - name: "Day Off Pilot"
+    website: "https://dayoffpilot.com"
+url: "https://dayoffpilot.com/data/"
+license: CC-BY-SA-4.0
+date-released: "2026-12-30"

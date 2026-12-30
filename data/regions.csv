@@ -1,0 +1,130 @@
+region,country_code,name_local,name_en
+DE-BW,DE,Baden-Württemberg,Baden-Württemberg
+DE-BY,DE,Bayern,Bavaria
+DE-BE,DE,Berlin,Berlin
+DE-BB,DE,Brandenburg,Brandenburg
+DE-HB,DE,Bremen,Bremen
+DE-HH,DE,Hamburg,Hamburg
+DE-HE,DE,Hessen,Hesse
+DE-MV,DE,Mecklenburg-Vorpommern,Mecklenburg-Western Pomerania
+DE-NI,DE,Niedersachsen,Lower Saxony
+DE-NW,DE,Nordrhein-Westfalen,North Rhine-Westphalia
+DE-RP,DE,Rheinland-Pfalz,Rhineland-Palatinate
+DE-SL,DE,Saarland,Saarland
+DE-SN,DE,Sachsen,Saxony
+DE-ST,DE,Sachsen-Anhalt,Saxony-Anhalt
+DE-SH,DE,Schleswig-Holstein,Schleswig-Holstein
+DE-TH,DE,Thüringen,Thuringia
+CH-AG,CH,Aargau,Aargau
+CH-AI,CH,Appenzell Innerrhoden,Appenzell Innerrhoden
+CH-AR,CH,Appenzell Ausserrhoden,Appenzell Ausserrhoden
+CH-BE,CH,Bern,Bern
+CH-BL,CH,Basel-Landschaft,Basel-Landschaft
+CH-BS,CH,Basel-Stadt,Basel-Stadt
+CH-FR,CH,Freiburg,Fribourg
+CH-GE,CH,Genf,Geneva
+CH-GL,CH,Glarus,Glarus
+CH-GR,CH,Graubünden,Graubünden
+CH-JU,CH,Jura,Jura
+CH-LU,CH,Luzern,Lucerne
+CH-NE,CH,Neuenburg,Neuchâtel
+CH-NW,CH,Nidwalden,Nidwalden
+CH-OW,CH,Obwalden,Obwalden
+CH-SG,CH,St. Gallen,St. Gallen
+CH-SH,CH,Schaffhausen,Schaffhausen
+CH-SO,CH,Solothurn,Solothurn
+CH-SZ,CH,Schwyz,Schwyz
+CH-TG,CH,Thurgau,Thurgau
+CH-TI,CH,Tessin,Ticino
+CH-UR,CH,Uri,Uri
+CH-VD,CH,Waadt,Vaud
+CH-VS,CH,Wallis,Valais
+CH-ZG,CH,Zug,Zug
+CH-ZH,CH,Zürich,Zurich
+ES-AN,ES,Andalucía,Andalusia
+ES-AR,ES,Aragón,Aragon
+ES-AS,ES,Asturias,Asturias
+ES-IB,ES,Islas Baleares,Balearic Islands
+ES-CN,ES,Canarias,Canary Islands
+ES-CB,ES,Cantabria,Cantabria
+ES-CM,ES,Castilla-La Mancha,Castilla-La Mancha
+ES-CL,ES,Castilla y León,Castile and León
+ES-CT,ES,Cataluña,Catalonia
+ES-EX,ES,Extremadura,Extremadura
+ES-GA,ES,Galicia,Galicia
+ES-MD,ES,Comunidad de Madrid,Community of Madrid
+ES-MC,ES,Región de Murcia,Region of Murcia
+ES-NC,ES,Navarra,Navarre
+ES-PV,ES,País Vasco,Basque Country
+ES-RI,ES,La Rioja,La Rioja
+ES-VC,ES,Comunidad Valenciana,Valencian Community
+ES-CE,ES,Ceuta,Ceuta
+ES-ML,ES,Melilla,Melilla
+GB-ENG,GB,England,England
+GB-WLS,GB,Wales,Wales
+GB-SCT,GB,Scotland,Scotland
+GB-NIR,GB,Northern Ireland,Northern Ireland
+CA-ON,CA,Ontario,Ontario
+CA-QC,CA,Quebec,Quebec
+CA-BC,CA,British Columbia,British Columbia
+CA-AB,CA,Alberta,Alberta
+CA-MB,CA,Manitoba,Manitoba
+CA-SK,CA,Saskatchewan,Saskatchewan
+CA-NS,CA,Nova Scotia,Nova Scotia
+CA-NB,CA,New Brunswick,New Brunswick
+CA-NL,CA,Newfoundland and Labrador,Newfoundland and Labrador
+CA-PE,CA,Prince Edward Island,Prince Edward Island
+CA-NT,CA,Northwest Territories,Northwest Territories
+CA-YT,CA,Yukon,Yukon
+CA-NU,CA,Nunavut,Nunavut
+BR-AC,BR,Acre,Acre
+BR-AL,BR,Alagoas,Alagoas
+BR-AM,BR,Amazonas,Amazonas
+BR-AP,BR,Amapá,Amapá
+BR-BA,BR,Bahia,Bahia
+BR-CE,BR,Ceará,Ceará
+BR-DF,BR,Distrito Federal,Distrito Federal
+BR-ES,BR,Espírito Santo,Espírito Santo
+BR-GO,BR,Goiás,Goiás
+BR-MA,BR,Maranhão,Maranhão
+BR-MG,BR,Minas Gerais,Minas Gerais
+BR-MS,BR,Mato Grosso do Sul,Mato Grosso do Sul
+BR-MT,BR,Mato Grosso,Mato Grosso
+BR-PA,BR,Pará,Pará
+BR-PB,BR,Paraíba,Paraíba
+BR-PE,BR,Pernambuco,Pernambuco
+BR-PI,BR,Piauí,Piauí
+BR-PR,BR,Paraná,Paraná
+BR-RJ,BR,Rio de Janeiro,Rio de Janeiro
+BR-RN,BR,Rio Grande do Norte,Rio Grande do Norte
+BR-RO,BR,Rondônia,Rondônia
+BR-RR,BR,Roraima,Roraima
+BR-RS,BR,Rio Grande do Sul,Rio Grande do Sul
+BR-SC,BR,Santa Catarina,Santa Catarina
+BR-SE,BR,Sergipe,Sergipe
+BR-SP,BR,São Paulo,São Paulo
+BR-TO,BR,Tocantins,Tocantins
+MY-JHR,MY,Johor,Johor
+MY-KDH,MY,Kedah,Kedah
+MY-KTN,MY,Kelantan,Kelantan
+MY-MLK,MY,Melaka,Melaka
+MY-NSN,MY,Negeri Sembilan,Negeri Sembilan
+MY-PHG,MY,Pahang,Pahang
+MY-PNG,MY,Penang,Penang
+MY-PRK,MY,Perak,Perak
+MY-PLS,MY,Perlis,Perlis
+MY-SBH,MY,Sabah,Sabah
+MY-SWK,MY,Sarawak,Sarawak
+MY-SGR,MY,Selangor,Selangor
+MY-TRG,MY,Terengganu,Terengganu
+MY-KUL,MY,Kuala Lumpur,Kuala Lumpur
+MY-LBN,MY,Labuan,Labuan
+MY-PJY,MY,Putrajaya,Putrajaya
+AU-NSW,AU,New South Wales,New South Wales
+AU-VIC,AU,Victoria,Victoria
+AU-QLD,AU,Queensland,Queensland
+AU-WA,AU,Western Australia,Western Australia
+AU-SA,AU,South Australia,South Australia
+AU-TAS,AU,Tasmania,Tasmania
+AU-ACT,AU,Australian Capital Territory,Australian Capital Territory
+AU-NT,AU,Northern Territory,Northern Territory

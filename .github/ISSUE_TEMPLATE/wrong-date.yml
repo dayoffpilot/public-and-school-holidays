@@ -1,0 +1,15 @@
+name: Wrong or missing date
+description: A holiday, a school break or a working-day count that is not right
+labels: ["data"]
+body:
+  - type: input
+    id: place
+    attributes: { label: Country and region, placeholder: "Germany, Bavaria" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What is wrong, placeholder: "15 August 2027 is listed as ... but ..." }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Link to the law or official calendar, description: Helps a lot, but not required }

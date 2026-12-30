@@ -1,0 +1,1414 @@
+country_code,country,year,region,region_name,period,school_year,from,to,school_free_day_only,last_verified
+PL,Poland,2025,PL-DS,dolnośląskie,winter,2024/2025,2025-02-03,2025-02-16,false,2026-12-14
+PL,Poland,2025,PL-DS,dolnośląskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-DS,dolnośląskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-DS,dolnośląskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-KP,kujawsko-pomorskie,winter,2024/2025,2025-01-20,2025-02-02,false,2026-12-14
+PL,Poland,2025,PL-KP,kujawsko-pomorskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-KP,kujawsko-pomorskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-KP,kujawsko-pomorskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-LU,lubelskie,winter,2024/2025,2025-02-17,2025-03-02,false,2026-12-14
+PL,Poland,2025,PL-LU,lubelskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-LU,lubelskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-LU,lubelskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-LB,lubuskie,winter,2024/2025,2025-01-20,2025-02-02,false,2026-12-14
+PL,Poland,2025,PL-LB,lubuskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-LB,lubuskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-LB,lubuskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-LD,łódzkie,winter,2024/2025,2025-02-17,2025-03-02,false,2026-12-14
+PL,Poland,2025,PL-LD,łódzkie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-LD,łódzkie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-LD,łódzkie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-MA,małopolskie,winter,2024/2025,2025-01-20,2025-02-02,false,2026-12-14
+PL,Poland,2025,PL-MA,małopolskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-MA,małopolskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-MA,małopolskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-MZ,mazowieckie,winter,2024/2025,2025-02-03,2025-02-16,false,2026-12-14
+PL,Poland,2025,PL-MZ,mazowieckie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-MZ,mazowieckie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-MZ,mazowieckie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-OP,opolskie,winter,2024/2025,2025-02-03,2025-02-16,false,2026-12-14
+PL,Poland,2025,PL-OP,opolskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-OP,opolskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-OP,opolskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-PK,podkarpackie,winter,2024/2025,2025-02-17,2025-03-02,false,2026-12-14
+PL,Poland,2025,PL-PK,podkarpackie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-PK,podkarpackie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-PK,podkarpackie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-PD,podlaskie,winter,2024/2025,2025-01-27,2025-02-09,false,2026-12-14
+PL,Poland,2025,PL-PD,podlaskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-PD,podlaskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-PD,podlaskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-PM,pomorskie,winter,2024/2025,2025-02-17,2025-03-02,false,2026-12-14
+PL,Poland,2025,PL-PM,pomorskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-PM,pomorskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-PM,pomorskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-SL,śląskie,winter,2024/2025,2025-02-17,2025-03-02,false,2026-12-14
+PL,Poland,2025,PL-SL,śląskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-SL,śląskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-SL,śląskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-SK,świętokrzyskie,winter,2024/2025,2025-01-20,2025-02-02,false,2026-12-14
+PL,Poland,2025,PL-SK,świętokrzyskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-SK,świętokrzyskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-SK,świętokrzyskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-WN,warmińsko-mazurskie,winter,2024/2025,2025-01-27,2025-02-09,false,2026-12-14
+PL,Poland,2025,PL-WN,warmińsko-mazurskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-WN,warmińsko-mazurskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-WN,warmińsko-mazurskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-WP,wielkopolskie,winter,2024/2025,2025-01-20,2025-02-02,false,2026-12-14
+PL,Poland,2025,PL-WP,wielkopolskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-WP,wielkopolskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-WP,wielkopolskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2025,PL-ZP,zachodniopomorskie,winter,2024/2025,2025-02-03,2025-02-16,false,2026-12-14
+PL,Poland,2025,PL-ZP,zachodniopomorskie,easter,2024/2025,2025-04-17,2025-04-22,false,2026-12-14
+PL,Poland,2025,PL-ZP,zachodniopomorskie,summer,2024/2025,2025-06-28,2025-08-31,false,2026-12-14
+PL,Poland,2025,PL-ZP,zachodniopomorskie,christmas,2025/2026,2025-12-22,2025-12-31,false,2026-12-14
+PL,Poland,2026,PL-DS,dolnośląskie,winter,2025/2026,2026-02-02,2026-02-15,false,2026-12-14
+PL,Poland,2026,PL-DS,dolnośląskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-DS,dolnośląskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-DS,dolnośląskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-KP,kujawsko-pomorskie,winter,2025/2026,2026-02-02,2026-02-15,false,2026-12-14
+PL,Poland,2026,PL-KP,kujawsko-pomorskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-KP,kujawsko-pomorskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-KP,kujawsko-pomorskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-LU,lubelskie,winter,2025/2026,2026-02-16,2026-03-01,false,2026-12-14
+PL,Poland,2026,PL-LU,lubelskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-LU,lubelskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-LU,lubelskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-LB,lubuskie,winter,2025/2026,2026-02-16,2026-03-01,false,2026-12-14
+PL,Poland,2026,PL-LB,lubuskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-LB,lubuskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-LB,lubuskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-LD,łódzkie,winter,2025/2026,2026-02-02,2026-02-15,false,2026-12-14
+PL,Poland,2026,PL-LD,łódzkie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-LD,łódzkie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-LD,łódzkie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-MA,małopolskie,winter,2025/2026,2026-02-02,2026-02-15,false,2026-12-14
+PL,Poland,2026,PL-MA,małopolskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-MA,małopolskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-MA,małopolskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-MZ,mazowieckie,winter,2025/2026,2026-01-19,2026-02-01,false,2026-12-14
+PL,Poland,2026,PL-MZ,mazowieckie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-MZ,mazowieckie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-MZ,mazowieckie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-OP,opolskie,winter,2025/2026,2026-02-02,2026-02-15,false,2026-12-14
+PL,Poland,2026,PL-OP,opolskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-OP,opolskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-OP,opolskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-PK,podkarpackie,winter,2025/2026,2026-02-16,2026-03-01,false,2026-12-14
+PL,Poland,2026,PL-PK,podkarpackie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-PK,podkarpackie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-PK,podkarpackie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-PD,podlaskie,winter,2025/2026,2026-01-19,2026-02-01,false,2026-12-14
+PL,Poland,2026,PL-PD,podlaskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-PD,podlaskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-PD,podlaskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-PM,pomorskie,winter,2025/2026,2026-01-19,2026-02-01,false,2026-12-14
+PL,Poland,2026,PL-PM,pomorskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-PM,pomorskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-PM,pomorskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-SL,śląskie,winter,2025/2026,2026-02-16,2026-03-01,false,2026-12-14
+PL,Poland,2026,PL-SL,śląskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-SL,śląskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-SL,śląskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-SK,świętokrzyskie,winter,2025/2026,2026-01-19,2026-02-01,false,2026-12-14
+PL,Poland,2026,PL-SK,świętokrzyskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-SK,świętokrzyskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-SK,świętokrzyskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-WN,warmińsko-mazurskie,winter,2025/2026,2026-01-19,2026-02-01,false,2026-12-14
+PL,Poland,2026,PL-WN,warmińsko-mazurskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-WN,warmińsko-mazurskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-WN,warmińsko-mazurskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-WP,wielkopolskie,winter,2025/2026,2026-02-16,2026-03-01,false,2026-12-14
+PL,Poland,2026,PL-WP,wielkopolskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-WP,wielkopolskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-WP,wielkopolskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2026,PL-ZP,zachodniopomorskie,winter,2025/2026,2026-02-02,2026-02-15,false,2026-12-14
+PL,Poland,2026,PL-ZP,zachodniopomorskie,easter,2025/2026,2026-04-02,2026-04-07,false,2026-12-14
+PL,Poland,2026,PL-ZP,zachodniopomorskie,summer,2025/2026,2026-06-27,2026-08-31,false,2026-12-14
+PL,Poland,2026,PL-ZP,zachodniopomorskie,christmas,2026/2027,2026-12-23,2026-12-31,false,2026-12-14
+PL,Poland,2027,PL-DS,dolnośląskie,winter,2026/2027,2027-01-18,2027-01-31,false,2026-12-14
+PL,Poland,2027,PL-DS,dolnośląskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-DS,dolnośląskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-KP,kujawsko-pomorskie,winter,2026/2027,2027-02-15,2027-02-28,false,2026-12-14
+PL,Poland,2027,PL-KP,kujawsko-pomorskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-KP,kujawsko-pomorskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-LU,lubelskie,winter,2026/2027,2027-02-01,2027-02-14,false,2026-12-14
+PL,Poland,2027,PL-LU,lubelskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-LU,lubelskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-LB,lubuskie,winter,2026/2027,2027-02-15,2027-02-28,false,2026-12-14
+PL,Poland,2027,PL-LB,lubuskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-LB,lubuskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-LD,łódzkie,winter,2026/2027,2027-01-18,2027-01-31,false,2026-12-14
+PL,Poland,2027,PL-LD,łódzkie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-LD,łódzkie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-MA,małopolskie,winter,2026/2027,2027-02-15,2027-02-28,false,2026-12-14
+PL,Poland,2027,PL-MA,małopolskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-MA,małopolskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-MZ,mazowieckie,winter,2026/2027,2027-02-01,2027-02-14,false,2026-12-14
+PL,Poland,2027,PL-MZ,mazowieckie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-MZ,mazowieckie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-OP,opolskie,winter,2026/2027,2027-01-18,2027-01-31,false,2026-12-14
+PL,Poland,2027,PL-OP,opolskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-OP,opolskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-PK,podkarpackie,winter,2026/2027,2027-01-18,2027-01-31,false,2026-12-14
+PL,Poland,2027,PL-PK,podkarpackie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-PK,podkarpackie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-PD,podlaskie,winter,2026/2027,2027-01-18,2027-01-31,false,2026-12-14
+PL,Poland,2027,PL-PD,podlaskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-PD,podlaskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-PM,pomorskie,winter,2026/2027,2027-02-01,2027-02-14,false,2026-12-14
+PL,Poland,2027,PL-PM,pomorskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-PM,pomorskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-SL,śląskie,winter,2026/2027,2027-01-18,2027-01-31,false,2026-12-14
+PL,Poland,2027,PL-SL,śląskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-SL,śląskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-SK,świętokrzyskie,winter,2026/2027,2027-02-01,2027-02-14,false,2026-12-14
+PL,Poland,2027,PL-SK,świętokrzyskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-SK,świętokrzyskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-WN,warmińsko-mazurskie,winter,2026/2027,2027-02-15,2027-02-28,false,2026-12-14
+PL,Poland,2027,PL-WN,warmińsko-mazurskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-WN,warmińsko-mazurskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-WP,wielkopolskie,winter,2026/2027,2027-02-15,2027-02-28,false,2026-12-14
+PL,Poland,2027,PL-WP,wielkopolskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-WP,wielkopolskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2027,PL-ZP,zachodniopomorskie,winter,2026/2027,2027-02-15,2027-02-28,false,2026-12-14
+PL,Poland,2027,PL-ZP,zachodniopomorskie,easter,2026/2027,2027-03-25,2027-03-30,false,2026-12-14
+PL,Poland,2027,PL-ZP,zachodniopomorskie,summer,2026/2027,2027-06-26,2027-08-31,false,2026-12-14
+PL,Poland,2028,PL-DS,dolnośląskie,winter,2027/2028,2028-02-14,2028-02-27,false,2026-12-14
+PL,Poland,2028,PL-KP,kujawsko-pomorskie,winter,2027/2028,2028-01-17,2028-01-30,false,2026-12-14
+PL,Poland,2028,PL-LU,lubelskie,winter,2027/2028,2028-02-14,2028-02-27,false,2026-12-14
+PL,Poland,2028,PL-LB,lubuskie,winter,2027/2028,2028-01-17,2028-01-30,false,2026-12-14
+PL,Poland,2028,PL-LD,łódzkie,winter,2027/2028,2028-01-31,2028-02-13,false,2026-12-14
+PL,Poland,2028,PL-MA,małopolskie,winter,2027/2028,2028-02-14,2028-02-27,false,2026-12-14
+PL,Poland,2028,PL-MZ,mazowieckie,winter,2027/2028,2028-01-31,2028-02-13,false,2026-12-14
+PL,Poland,2028,PL-OP,opolskie,winter,2027/2028,2028-02-14,2028-02-27,false,2026-12-14
+PL,Poland,2028,PL-PK,podkarpackie,winter,2027/2028,2028-01-31,2028-02-13,false,2026-12-14
+PL,Poland,2028,PL-PD,podlaskie,winter,2027/2028,2028-01-17,2028-01-30,false,2026-12-14
+PL,Poland,2028,PL-PM,pomorskie,winter,2027/2028,2028-01-17,2028-01-30,false,2026-12-14
+PL,Poland,2028,PL-SL,śląskie,winter,2027/2028,2028-02-14,2028-02-27,false,2026-12-14
+PL,Poland,2028,PL-SK,świętokrzyskie,winter,2027/2028,2028-01-17,2028-01-30,false,2026-12-14
+PL,Poland,2028,PL-WN,warmińsko-mazurskie,winter,2027/2028,2028-01-31,2028-02-13,false,2026-12-14
+PL,Poland,2028,PL-WP,wielkopolskie,winter,2027/2028,2028-01-17,2028-01-30,false,2026-12-14
+PL,Poland,2028,PL-ZP,zachodniopomorskie,winter,2027/2028,2028-01-17,2028-01-30,false,2026-12-14
+DE,Germany,2025,DE-BW,Baden-Württemberg,easter,2024/2025,2025-04-14,2025-04-26,false,2026-12-14
+DE,Germany,2025,DE-BW,Baden-Württemberg,pentecost,2024/2025,2025-06-10,2025-06-20,false,2026-12-14
+DE,Germany,2025,DE-BW,Baden-Württemberg,summer,2024/2025,2025-07-31,2025-09-13,false,2026-12-14
+DE,Germany,2025,DE-BW,Baden-Württemberg,autumn,2025/2026,2025-10-27,2025-10-30,false,2026-12-14
+DE,Germany,2025,DE-BW,Baden-Württemberg,autumn,2025/2026,2025-10-31,2025-10-31,true,2026-12-14
+DE,Germany,2025,DE-BW,Baden-Württemberg,christmas,2025/2026,2025-12-22,2026-01-05,false,2026-12-14
+DE,Germany,2025,DE-BY,Bayern,easter,2024/2025,2025-03-03,2025-03-07,false,2026-12-14
+DE,Germany,2025,DE-BY,Bayern,easter,2024/2025,2025-04-14,2025-04-25,false,2026-12-14
+DE,Germany,2025,DE-BY,Bayern,pentecost,2024/2025,2025-06-10,2025-06-20,false,2026-12-14
+DE,Germany,2025,DE-BY,Bayern,summer,2024/2025,2025-08-01,2025-08-01,false,2026-12-14
+DE,Germany,2025,DE-BY,Bayern,summer,2024/2025,2025-08-04,2025-09-15,false,2026-12-14
+DE,Germany,2025,DE-BY,Bayern,autumn,2025/2026,2025-11-03,2025-11-07,true,2026-12-14
+DE,Germany,2025,DE-BY,Bayern,christmas,2025/2026,2025-12-22,2026-01-05,false,2026-12-14
+DE,Germany,2025,DE-BE,Berlin,winter,2024/2025,2025-02-03,2025-02-08,false,2026-12-14
+DE,Germany,2025,DE-BE,Berlin,easter,2024/2025,2025-04-14,2025-04-25,false,2026-12-14
+DE,Germany,2025,DE-BE,Berlin,easter,2024/2025,2025-05-02,2025-05-02,true,2026-12-14
+DE,Germany,2025,DE-BE,Berlin,pentecost,2024/2025,2025-05-30,2025-05-30,true,2026-12-14
+DE,Germany,2025,DE-BE,Berlin,pentecost,2024/2025,2025-06-10,2025-06-10,false,2026-12-14
+DE,Germany,2025,DE-BE,Berlin,summer,2024/2025,2025-07-24,2025-09-06,false,2026-12-14
+DE,Germany,2025,DE-BE,Berlin,autumn,2025/2026,2025-10-20,2025-11-01,false,2026-12-14
+DE,Germany,2025,DE-BE,Berlin,christmas,2025/2026,2025-12-22,2026-01-02,false,2026-12-14
+DE,Germany,2025,DE-BB,Brandenburg,winter,2024/2025,2025-02-03,2025-02-08,false,2026-12-14
+DE,Germany,2025,DE-BB,Brandenburg,easter,2024/2025,2025-04-14,2025-04-25,false,2026-12-14
+DE,Germany,2025,DE-BB,Brandenburg,pentecost,2024/2025,2025-06-10,2025-06-10,false,2026-12-14
+DE,Germany,2025,DE-BB,Brandenburg,summer,2024/2025,2025-07-24,2025-09-06,false,2026-12-14
+DE,Germany,2025,DE-BB,Brandenburg,autumn,2025/2026,2025-10-20,2025-11-01,false,2026-12-14
+DE,Germany,2025,DE-BB,Brandenburg,christmas,2025/2026,2025-12-22,2026-01-02,false,2026-12-14
+DE,Germany,2025,DE-HB,Bremen,winter,2024/2025,2025-02-03,2025-02-04,false,2026-12-14
+DE,Germany,2025,DE-HB,Bremen,easter,2024/2025,2025-04-07,2025-04-19,false,2026-12-14
+DE,Germany,2025,DE-HB,Bremen,easter,2024/2025,2025-04-30,2025-04-30,false,2026-12-14
+DE,Germany,2025,DE-HB,Bremen,easter,2024/2025,2025-05-02,2025-05-02,false,2026-12-14
+DE,Germany,2025,DE-HB,Bremen,pentecost,2024/2025,2025-05-30,2025-05-30,false,2026-12-14
+DE,Germany,2025,DE-HB,Bremen,pentecost,2024/2025,2025-06-10,2025-06-10,false,2026-12-14
+DE,Germany,2025,DE-HB,Bremen,summer,2024/2025,2025-07-03,2025-08-13,false,2026-12-14
+DE,Germany,2025,DE-HB,Bremen,autumn,2025/2026,2025-10-13,2025-10-25,false,2026-12-14
+DE,Germany,2025,DE-HB,Bremen,christmas,2025/2026,2025-12-22,2026-01-05,false,2026-12-14
+DE,Germany,2025,DE-HH,Hamburg,winter,2024/2025,2025-01-31,2025-01-31,false,2026-12-14
+DE,Germany,2025,DE-HH,Hamburg,easter,2024/2025,2025-03-10,2025-03-21,false,2026-12-14
+DE,Germany,2025,DE-HH,Hamburg,easter,2024/2025,2025-05-02,2025-05-02,false,2026-12-14
+DE,Germany,2025,DE-HH,Hamburg,pentecost,2024/2025,2025-05-26,2025-05-30,false,2026-12-14
+DE,Germany,2025,DE-HH,Hamburg,summer,2024/2025,2025-07-24,2025-09-03,false,2026-12-14
+DE,Germany,2025,DE-HH,Hamburg,autumn,2025/2026,2025-10-20,2025-10-31,false,2026-12-14
+DE,Germany,2025,DE-HH,Hamburg,christmas,2025/2026,2025-12-17,2026-01-02,false,2026-12-14
+DE,Germany,2025,DE-HE,Hessen,easter,2024/2025,2025-04-07,2025-04-21,false,2026-12-14
+DE,Germany,2025,DE-HE,Hessen,summer,2024/2025,2025-07-07,2025-08-15,false,2026-12-14
+DE,Germany,2025,DE-HE,Hessen,autumn,2025/2026,2025-10-06,2025-10-18,false,2026-12-14
+DE,Germany,2025,DE-HE,Hessen,christmas,2025/2026,2025-12-22,2026-01-10,false,2026-12-14
+DE,Germany,2025,DE-MV,Mecklenburg-Vorpommern,winter,2024/2025,2025-02-03,2025-02-14,false,2026-12-14
+DE,Germany,2025,DE-MV,Mecklenburg-Vorpommern,easter,2024/2025,2025-04-14,2025-04-23,false,2026-12-14
+DE,Germany,2025,DE-MV,Mecklenburg-Vorpommern,pentecost,2024/2025,2025-05-30,2025-05-30,false,2026-12-14
+DE,Germany,2025,DE-MV,Mecklenburg-Vorpommern,pentecost,2024/2025,2025-06-06,2025-06-10,false,2026-12-14
+DE,Germany,2025,DE-MV,Mecklenburg-Vorpommern,summer,2024/2025,2025-07-28,2025-09-06,false,2026-12-14
+DE,Germany,2025,DE-MV,Mecklenburg-Vorpommern,autumn,2025/2026,2025-10-02,2025-10-02,false,2026-12-14
+DE,Germany,2025,DE-MV,Mecklenburg-Vorpommern,autumn,2025/2026,2025-10-20,2025-10-24,false,2026-12-14
+DE,Germany,2025,DE-MV,Mecklenburg-Vorpommern,autumn,2025/2026,2025-11-03,2025-11-03,false,2026-12-14
+DE,Germany,2025,DE-MV,Mecklenburg-Vorpommern,christmas,2025/2026,2025-12-20,2026-01-03,false,2026-12-14
+DE,Germany,2025,DE-NI,Niedersachsen,winter,2024/2025,2025-02-03,2025-02-04,false,2026-12-14
+DE,Germany,2025,DE-NI,Niedersachsen,easter,2024/2025,2025-04-07,2025-04-19,false,2026-12-14
+DE,Germany,2025,DE-NI,Niedersachsen,easter,2024/2025,2025-04-30,2025-04-30,false,2026-12-14
+DE,Germany,2025,DE-NI,Niedersachsen,easter,2024/2025,2025-05-02,2025-05-02,false,2026-12-14
+DE,Germany,2025,DE-NI,Niedersachsen,pentecost,2024/2025,2025-05-30,2025-05-30,false,2026-12-14
+DE,Germany,2025,DE-NI,Niedersachsen,pentecost,2024/2025,2025-06-10,2025-06-10,false,2026-12-14
+DE,Germany,2025,DE-NI,Niedersachsen,summer,2024/2025,2025-07-03,2025-08-13,false,2026-12-14
+DE,Germany,2025,DE-NI,Niedersachsen,autumn,2025/2026,2025-10-13,2025-10-25,false,2026-12-14
+DE,Germany,2025,DE-NI,Niedersachsen,christmas,2025/2026,2025-12-22,2026-01-05,false,2026-12-14
+DE,Germany,2025,DE-NW,Nordrhein-Westfalen,easter,2024/2025,2025-04-14,2025-04-26,false,2026-12-14
+DE,Germany,2025,DE-NW,Nordrhein-Westfalen,pentecost,2024/2025,2025-06-10,2025-06-10,false,2026-12-14
+DE,Germany,2025,DE-NW,Nordrhein-Westfalen,summer,2024/2025,2025-07-14,2025-08-26,false,2026-12-14
+DE,Germany,2025,DE-NW,Nordrhein-Westfalen,autumn,2025/2026,2025-10-13,2025-10-25,false,2026-12-14
+DE,Germany,2025,DE-NW,Nordrhein-Westfalen,christmas,2025/2026,2025-12-22,2026-01-06,false,2026-12-14
+DE,Germany,2025,DE-RP,Rheinland-Pfalz,easter,2024/2025,2025-04-14,2025-04-25,false,2026-12-14
+DE,Germany,2025,DE-RP,Rheinland-Pfalz,summer,2024/2025,2025-07-07,2025-08-15,false,2026-12-14
+DE,Germany,2025,DE-RP,Rheinland-Pfalz,autumn,2025/2026,2025-10-13,2025-10-24,false,2026-12-14
+DE,Germany,2025,DE-RP,Rheinland-Pfalz,christmas,2025/2026,2025-12-22,2026-01-07,false,2026-12-14
+DE,Germany,2025,DE-SL,Saarland,winter,2024/2025,2025-02-24,2025-03-04,false,2026-12-14
+DE,Germany,2025,DE-SL,Saarland,easter,2024/2025,2025-04-14,2025-04-25,false,2026-12-14
+DE,Germany,2025,DE-SL,Saarland,summer,2024/2025,2025-07-07,2025-08-14,false,2026-12-14
+DE,Germany,2025,DE-SL,Saarland,autumn,2025/2026,2025-10-13,2025-10-24,false,2026-12-14
+DE,Germany,2025,DE-SL,Saarland,christmas,2025/2026,2025-12-22,2026-01-02,false,2026-12-14
+DE,Germany,2025,DE-SN,Sachsen,winter,2024/2025,2025-02-17,2025-03-01,false,2026-12-14
+DE,Germany,2025,DE-SN,Sachsen,easter,2024/2025,2025-04-18,2025-04-25,false,2026-12-14
+DE,Germany,2025,DE-SN,Sachsen,pentecost,2024/2025,2025-05-30,2025-05-30,true,2026-12-14
+DE,Germany,2025,DE-SN,Sachsen,summer,2024/2025,2025-06-28,2025-08-08,false,2026-12-14
+DE,Germany,2025,DE-SN,Sachsen,autumn,2025/2026,2025-10-06,2025-10-18,false,2026-12-14
+DE,Germany,2025,DE-SN,Sachsen,christmas,2025/2026,2025-12-22,2026-01-02,false,2026-12-14
+DE,Germany,2025,DE-ST,Sachsen-Anhalt,winter,2024/2025,2025-01-27,2025-01-31,false,2026-12-14
+DE,Germany,2025,DE-ST,Sachsen-Anhalt,easter,2024/2025,2025-04-07,2025-04-19,false,2026-12-14
+DE,Germany,2025,DE-ST,Sachsen-Anhalt,pentecost,2024/2025,2025-05-30,2025-05-30,false,2026-12-14
+DE,Germany,2025,DE-ST,Sachsen-Anhalt,summer,2024/2025,2025-06-28,2025-08-08,false,2026-12-14
+DE,Germany,2025,DE-ST,Sachsen-Anhalt,autumn,2025/2026,2025-10-13,2025-10-25,false,2026-12-14
+DE,Germany,2025,DE-ST,Sachsen-Anhalt,christmas,2025/2026,2025-12-22,2026-01-05,false,2026-12-14
+DE,Germany,2025,DE-SH,Schleswig-Holstein,easter,2024/2025,2025-04-11,2025-04-25,false,2026-12-14
+DE,Germany,2025,DE-SH,Schleswig-Holstein,pentecost,2024/2025,2025-05-30,2025-05-30,false,2026-12-14
+DE,Germany,2025,DE-SH,Schleswig-Holstein,summer,2024/2025,2025-07-28,2025-09-06,false,2026-12-14
+DE,Germany,2025,DE-SH,Schleswig-Holstein,autumn,2025/2026,2025-10-20,2025-10-30,false,2026-12-14
+DE,Germany,2025,DE-SH,Schleswig-Holstein,christmas,2025/2026,2025-12-19,2026-01-06,false,2026-12-14
+DE,Germany,2025,DE-TH,Thüringen,winter,2024/2025,2025-02-03,2025-02-08,false,2026-12-14
+DE,Germany,2025,DE-TH,Thüringen,easter,2024/2025,2025-04-07,2025-04-19,false,2026-12-14
+DE,Germany,2025,DE-TH,Thüringen,pentecost,2024/2025,2025-05-30,2025-05-30,true,2026-12-14
+DE,Germany,2025,DE-TH,Thüringen,summer,2024/2025,2025-06-28,2025-08-08,false,2026-12-14
+DE,Germany,2025,DE-TH,Thüringen,autumn,2025/2026,2025-10-06,2025-10-18,false,2026-12-14
+DE,Germany,2025,DE-TH,Thüringen,christmas,2025/2026,2025-12-22,2026-01-03,false,2026-12-14
+DE,Germany,2026,DE-BW,Baden-Württemberg,easter,2025/2026,2026-03-30,2026-04-11,false,2026-12-14
+DE,Germany,2026,DE-BW,Baden-Württemberg,pentecost,2025/2026,2026-05-26,2026-06-05,false,2026-12-14
+DE,Germany,2026,DE-BW,Baden-Württemberg,summer,2025/2026,2026-07-30,2026-09-12,false,2026-12-14
+DE,Germany,2026,DE-BW,Baden-Württemberg,autumn,2026/2027,2026-10-26,2026-10-30,false,2026-12-14
+DE,Germany,2026,DE-BW,Baden-Württemberg,autumn,2026/2027,2026-10-31,2026-10-31,true,2026-12-14
+DE,Germany,2026,DE-BW,Baden-Württemberg,christmas,2026/2027,2026-12-23,2027-01-09,false,2026-12-14
+DE,Germany,2026,DE-BY,Bayern,easter,2025/2026,2026-02-16,2026-02-20,false,2026-12-14
+DE,Germany,2026,DE-BY,Bayern,easter,2025/2026,2026-03-30,2026-04-10,false,2026-12-14
+DE,Germany,2026,DE-BY,Bayern,pentecost,2025/2026,2026-05-26,2026-06-05,false,2026-12-14
+DE,Germany,2026,DE-BY,Bayern,summer,2025/2026,2026-08-03,2026-09-14,false,2026-12-14
+DE,Germany,2026,DE-BY,Bayern,autumn,2026/2027,2026-11-02,2026-11-06,true,2026-12-14
+DE,Germany,2026,DE-BY,Bayern,christmas,2026/2027,2026-12-24,2027-01-08,false,2026-12-14
+DE,Germany,2026,DE-BE,Berlin,winter,2025/2026,2026-02-02,2026-02-07,false,2026-12-14
+DE,Germany,2026,DE-BE,Berlin,easter,2025/2026,2026-03-30,2026-04-10,false,2026-12-14
+DE,Germany,2026,DE-BE,Berlin,pentecost,2025/2026,2026-05-15,2026-05-15,true,2026-12-14
+DE,Germany,2026,DE-BE,Berlin,pentecost,2025/2026,2026-05-26,2026-05-26,false,2026-12-14
+DE,Germany,2026,DE-BE,Berlin,summer,2025/2026,2026-07-09,2026-08-22,false,2026-12-14
+DE,Germany,2026,DE-BE,Berlin,autumn,2026/2027,2026-10-19,2026-10-31,false,2026-12-14
+DE,Germany,2026,DE-BE,Berlin,christmas,2026/2027,2026-12-23,2027-01-02,false,2026-12-14
+DE,Germany,2026,DE-BB,Brandenburg,winter,2025/2026,2026-02-02,2026-02-07,false,2026-12-14
+DE,Germany,2026,DE-BB,Brandenburg,easter,2025/2026,2026-03-30,2026-04-10,false,2026-12-14
+DE,Germany,2026,DE-BB,Brandenburg,pentecost,2025/2026,2026-05-26,2026-05-26,false,2026-12-14
+DE,Germany,2026,DE-BB,Brandenburg,summer,2025/2026,2026-07-09,2026-08-22,false,2026-12-14
+DE,Germany,2026,DE-BB,Brandenburg,autumn,2026/2027,2026-10-19,2026-10-30,false,2026-12-14
+DE,Germany,2026,DE-BB,Brandenburg,christmas,2026/2027,2026-12-23,2027-01-02,false,2026-12-14
+DE,Germany,2026,DE-HB,Bremen,winter,2025/2026,2026-02-02,2026-02-03,false,2026-12-14
+DE,Germany,2026,DE-HB,Bremen,easter,2025/2026,2026-03-23,2026-04-07,false,2026-12-14
+DE,Germany,2026,DE-HB,Bremen,pentecost,2025/2026,2026-05-15,2026-05-15,false,2026-12-14
+DE,Germany,2026,DE-HB,Bremen,pentecost,2025/2026,2026-05-26,2026-05-26,false,2026-12-14
+DE,Germany,2026,DE-HB,Bremen,summer,2025/2026,2026-07-02,2026-08-12,false,2026-12-14
+DE,Germany,2026,DE-HB,Bremen,autumn,2026/2027,2026-10-12,2026-10-24,false,2026-12-14
+DE,Germany,2026,DE-HB,Bremen,christmas,2026/2027,2026-12-23,2027-01-09,false,2026-12-14
+DE,Germany,2026,DE-HH,Hamburg,winter,2025/2026,2026-01-30,2026-01-30,false,2026-12-14
+DE,Germany,2026,DE-HH,Hamburg,easter,2025/2026,2026-03-02,2026-03-13,false,2026-12-14
+DE,Germany,2026,DE-HH,Hamburg,pentecost,2025/2026,2026-05-11,2026-05-15,false,2026-12-14
+DE,Germany,2026,DE-HH,Hamburg,summer,2025/2026,2026-07-09,2026-08-19,false,2026-12-14
+DE,Germany,2026,DE-HH,Hamburg,autumn,2026/2027,2026-10-19,2026-10-30,false,2026-12-14
+DE,Germany,2026,DE-HH,Hamburg,christmas,2026/2027,2026-12-21,2027-01-01,false,2026-12-14
+DE,Germany,2026,DE-HE,Hessen,easter,2025/2026,2026-03-30,2026-04-10,false,2026-12-14
+DE,Germany,2026,DE-HE,Hessen,summer,2025/2026,2026-06-29,2026-08-07,false,2026-12-14
+DE,Germany,2026,DE-HE,Hessen,autumn,2026/2027,2026-10-05,2026-10-17,false,2026-12-14
+DE,Germany,2026,DE-HE,Hessen,christmas,2026/2027,2026-12-23,2027-01-12,false,2026-12-14
+DE,Germany,2026,DE-MV,Mecklenburg-Vorpommern,winter,2025/2026,2026-02-09,2026-02-20,false,2026-12-14
+DE,Germany,2026,DE-MV,Mecklenburg-Vorpommern,easter,2025/2026,2026-03-30,2026-04-08,false,2026-12-14
+DE,Germany,2026,DE-MV,Mecklenburg-Vorpommern,pentecost,2025/2026,2026-05-15,2026-05-15,false,2026-12-14
+DE,Germany,2026,DE-MV,Mecklenburg-Vorpommern,pentecost,2025/2026,2026-05-22,2026-05-26,false,2026-12-14
+DE,Germany,2026,DE-MV,Mecklenburg-Vorpommern,summer,2025/2026,2026-07-13,2026-08-22,false,2026-12-14
+DE,Germany,2026,DE-MV,Mecklenburg-Vorpommern,autumn,2026/2027,2026-10-15,2026-10-24,false,2026-12-14
+DE,Germany,2026,DE-MV,Mecklenburg-Vorpommern,christmas,2026/2027,2026-12-21,2027-01-02,false,2026-12-14
+DE,Germany,2026,DE-NI,Niedersachsen,winter,2025/2026,2026-02-02,2026-02-03,false,2026-12-14
+DE,Germany,2026,DE-NI,Niedersachsen,easter,2025/2026,2026-03-23,2026-04-07,false,2026-12-14
+DE,Germany,2026,DE-NI,Niedersachsen,pentecost,2025/2026,2026-05-15,2026-05-15,false,2026-12-14
+DE,Germany,2026,DE-NI,Niedersachsen,pentecost,2025/2026,2026-05-26,2026-05-26,false,2026-12-14
+DE,Germany,2026,DE-NI,Niedersachsen,summer,2025/2026,2026-07-02,2026-08-12,false,2026-12-14
+DE,Germany,2026,DE-NI,Niedersachsen,autumn,2026/2027,2026-10-12,2026-10-24,false,2026-12-14
+DE,Germany,2026,DE-NI,Niedersachsen,christmas,2026/2027,2026-12-23,2027-01-09,false,2026-12-14
+DE,Germany,2026,DE-NW,Nordrhein-Westfalen,easter,2025/2026,2026-03-30,2026-04-11,false,2026-12-14
+DE,Germany,2026,DE-NW,Nordrhein-Westfalen,pentecost,2025/2026,2026-05-26,2026-05-26,false,2026-12-14
+DE,Germany,2026,DE-NW,Nordrhein-Westfalen,summer,2025/2026,2026-07-20,2026-09-01,false,2026-12-14
+DE,Germany,2026,DE-NW,Nordrhein-Westfalen,autumn,2026/2027,2026-10-17,2026-10-31,false,2026-12-14
+DE,Germany,2026,DE-NW,Nordrhein-Westfalen,christmas,2026/2027,2026-12-23,2027-01-06,false,2026-12-14
+DE,Germany,2026,DE-RP,Rheinland-Pfalz,easter,2025/2026,2026-03-30,2026-04-10,false,2026-12-14
+DE,Germany,2026,DE-RP,Rheinland-Pfalz,summer,2025/2026,2026-06-29,2026-08-07,false,2026-12-14
+DE,Germany,2026,DE-RP,Rheinland-Pfalz,autumn,2026/2027,2026-10-05,2026-10-16,false,2026-12-14
+DE,Germany,2026,DE-RP,Rheinland-Pfalz,christmas,2026/2027,2026-12-23,2027-01-08,false,2026-12-14
+DE,Germany,2026,DE-SL,Saarland,winter,2025/2026,2026-02-16,2026-02-20,false,2026-12-14
+DE,Germany,2026,DE-SL,Saarland,easter,2025/2026,2026-04-07,2026-04-17,false,2026-12-14
+DE,Germany,2026,DE-SL,Saarland,summer,2025/2026,2026-06-29,2026-08-07,false,2026-12-14
+DE,Germany,2026,DE-SL,Saarland,autumn,2026/2027,2026-10-05,2026-10-16,false,2026-12-14
+DE,Germany,2026,DE-SL,Saarland,christmas,2026/2027,2026-12-21,2026-12-31,false,2026-12-14
+DE,Germany,2026,DE-SN,Sachsen,winter,2025/2026,2026-02-09,2026-02-21,false,2026-12-14
+DE,Germany,2026,DE-SN,Sachsen,easter,2025/2026,2026-04-03,2026-04-10,false,2026-12-14
+DE,Germany,2026,DE-SN,Sachsen,pentecost,2025/2026,2026-05-15,2026-05-15,true,2026-12-14
+DE,Germany,2026,DE-SN,Sachsen,summer,2025/2026,2026-07-04,2026-08-14,false,2026-12-14
+DE,Germany,2026,DE-SN,Sachsen,autumn,2026/2027,2026-10-12,2026-10-24,false,2026-12-14
+DE,Germany,2026,DE-SN,Sachsen,christmas,2026/2027,2026-12-23,2027-01-02,false,2026-12-14
+DE,Germany,2026,DE-ST,Sachsen-Anhalt,winter,2025/2026,2026-01-31,2026-02-06,false,2026-12-14
+DE,Germany,2026,DE-ST,Sachsen-Anhalt,easter,2025/2026,2026-03-30,2026-04-04,false,2026-12-14
+DE,Germany,2026,DE-ST,Sachsen-Anhalt,pentecost,2025/2026,2026-05-26,2026-05-29,false,2026-12-14
+DE,Germany,2026,DE-ST,Sachsen-Anhalt,summer,2025/2026,2026-07-04,2026-08-14,false,2026-12-14
+DE,Germany,2026,DE-ST,Sachsen-Anhalt,autumn,2026/2027,2026-10-19,2026-10-30,false,2026-12-14
+DE,Germany,2026,DE-ST,Sachsen-Anhalt,christmas,2026/2027,2026-12-21,2027-01-02,false,2026-12-14
+DE,Germany,2026,DE-SH,Schleswig-Holstein,easter,2025/2026,2026-03-26,2026-04-10,false,2026-12-14
+DE,Germany,2026,DE-SH,Schleswig-Holstein,pentecost,2025/2026,2026-05-15,2026-05-15,false,2026-12-14
+DE,Germany,2026,DE-SH,Schleswig-Holstein,summer,2025/2026,2026-07-04,2026-08-15,false,2026-12-14
+DE,Germany,2026,DE-SH,Schleswig-Holstein,autumn,2026/2027,2026-10-12,2026-10-24,false,2026-12-14
+DE,Germany,2026,DE-SH,Schleswig-Holstein,christmas,2026/2027,2026-12-21,2027-01-06,false,2026-12-14
+DE,Germany,2026,DE-TH,Thüringen,winter,2025/2026,2026-02-16,2026-02-21,false,2026-12-14
+DE,Germany,2026,DE-TH,Thüringen,easter,2025/2026,2026-04-07,2026-04-17,false,2026-12-14
+DE,Germany,2026,DE-TH,Thüringen,pentecost,2025/2026,2026-05-15,2026-05-15,true,2026-12-14
+DE,Germany,2026,DE-TH,Thüringen,summer,2025/2026,2026-07-04,2026-08-14,false,2026-12-14
+DE,Germany,2026,DE-TH,Thüringen,autumn,2026/2027,2026-10-12,2026-10-24,false,2026-12-14
+DE,Germany,2026,DE-TH,Thüringen,christmas,2026/2027,2026-12-23,2027-01-02,false,2026-12-14
+DE,Germany,2027,DE-BW,Baden-Württemberg,easter,2026/2027,2027-03-25,2027-03-25,true,2026-12-14
+DE,Germany,2027,DE-BW,Baden-Württemberg,easter,2026/2027,2027-03-30,2027-04-03,false,2026-12-14
+DE,Germany,2027,DE-BW,Baden-Württemberg,pentecost,2026/2027,2027-05-18,2027-05-29,false,2026-12-14
+DE,Germany,2027,DE-BW,Baden-Württemberg,summer,2026/2027,2027-07-29,2027-09-11,false,2026-12-14
+DE,Germany,2027,DE-BW,Baden-Württemberg,autumn,2027/2028,2027-11-02,2027-11-06,false,2026-12-14
+DE,Germany,2027,DE-BW,Baden-Württemberg,christmas,2027/2028,2027-12-23,2028-01-08,false,2026-12-14
+DE,Germany,2027,DE-BY,Bayern,easter,2026/2027,2027-02-08,2027-02-12,false,2026-12-14
+DE,Germany,2027,DE-BY,Bayern,easter,2026/2027,2027-03-22,2027-04-02,false,2026-12-14
+DE,Germany,2027,DE-BY,Bayern,pentecost,2026/2027,2027-05-18,2027-05-28,false,2026-12-14
+DE,Germany,2027,DE-BY,Bayern,summer,2026/2027,2027-08-02,2027-09-13,false,2026-12-14
+DE,Germany,2027,DE-BY,Bayern,autumn,2027/2028,2027-11-02,2027-11-05,true,2026-12-14
+DE,Germany,2027,DE-BY,Bayern,christmas,2027/2028,2027-12-24,2028-01-07,false,2026-12-14
+DE,Germany,2027,DE-BE,Berlin,winter,2026/2027,2027-02-01,2027-02-06,false,2026-12-14
+DE,Germany,2027,DE-BE,Berlin,easter,2026/2027,2027-03-22,2027-04-02,false,2026-12-14
+DE,Germany,2027,DE-BE,Berlin,pentecost,2026/2027,2027-05-07,2027-05-07,true,2026-12-14
+DE,Germany,2027,DE-BE,Berlin,pentecost,2026/2027,2027-05-18,2027-05-19,false,2026-12-14
+DE,Germany,2027,DE-BE,Berlin,summer,2026/2027,2027-07-01,2027-08-14,false,2026-12-14
+DE,Germany,2027,DE-BE,Berlin,autumn,2027/2028,2027-10-11,2027-10-23,false,2026-12-14
+DE,Germany,2027,DE-BE,Berlin,christmas,2027/2028,2027-12-22,2027-12-31,false,2026-12-14
+DE,Germany,2027,DE-BB,Brandenburg,winter,2026/2027,2027-02-01,2027-02-06,false,2026-12-14
+DE,Germany,2027,DE-BB,Brandenburg,easter,2026/2027,2027-03-22,2027-04-03,false,2026-12-14
+DE,Germany,2027,DE-BB,Brandenburg,pentecost,2026/2027,2027-05-18,2027-05-18,false,2026-12-14
+DE,Germany,2027,DE-BB,Brandenburg,summer,2026/2027,2027-07-01,2027-08-14,false,2026-12-14
+DE,Germany,2027,DE-BB,Brandenburg,autumn,2027/2028,2027-10-11,2027-10-23,false,2026-12-14
+DE,Germany,2027,DE-BB,Brandenburg,christmas,2027/2028,2027-12-23,2027-12-31,false,2026-12-14
+DE,Germany,2027,DE-HB,Bremen,winter,2026/2027,2027-02-01,2027-02-02,false,2026-12-14
+DE,Germany,2027,DE-HB,Bremen,easter,2026/2027,2027-03-22,2027-04-03,false,2026-12-14
+DE,Germany,2027,DE-HB,Bremen,pentecost,2026/2027,2027-05-07,2027-05-07,false,2026-12-14
+DE,Germany,2027,DE-HB,Bremen,pentecost,2026/2027,2027-05-18,2027-05-18,false,2026-12-14
+DE,Germany,2027,DE-HB,Bremen,summer,2026/2027,2027-07-08,2027-08-18,false,2026-12-14
+DE,Germany,2027,DE-HB,Bremen,autumn,2027/2028,2027-10-18,2027-10-30,false,2026-12-14
+DE,Germany,2027,DE-HB,Bremen,christmas,2027/2028,2027-12-23,2028-01-08,false,2026-12-14
+DE,Germany,2027,DE-HH,Hamburg,winter,2026/2027,2027-01-29,2027-01-29,false,2026-12-14
+DE,Germany,2027,DE-HH,Hamburg,easter,2026/2027,2027-03-01,2027-03-12,false,2026-12-14
+DE,Germany,2027,DE-HH,Hamburg,pentecost,2026/2027,2027-05-07,2027-05-14,false,2026-12-14
+DE,Germany,2027,DE-HH,Hamburg,summer,2026/2027,2027-07-01,2027-08-11,false,2026-12-14
+DE,Germany,2027,DE-HH,Hamburg,autumn,2027/2028,2027-10-11,2027-10-22,false,2026-12-14
+DE,Germany,2027,DE-HH,Hamburg,christmas,2027/2028,2027-12-20,2027-12-31,false,2026-12-14
+DE,Germany,2027,DE-HE,Hessen,easter,2026/2027,2027-03-22,2027-04-02,false,2026-12-14
+DE,Germany,2027,DE-HE,Hessen,summer,2026/2027,2027-06-28,2027-08-06,false,2026-12-14
+DE,Germany,2027,DE-HE,Hessen,autumn,2027/2028,2027-10-04,2027-10-16,false,2026-12-14
+DE,Germany,2027,DE-HE,Hessen,christmas,2027/2028,2027-12-23,2028-01-11,false,2026-12-14
+DE,Germany,2027,DE-MV,Mecklenburg-Vorpommern,winter,2026/2027,2027-02-08,2027-02-19,false,2026-12-14
+DE,Germany,2027,DE-MV,Mecklenburg-Vorpommern,easter,2026/2027,2027-03-24,2027-04-02,false,2026-12-14
+DE,Germany,2027,DE-MV,Mecklenburg-Vorpommern,pentecost,2026/2027,2027-05-07,2027-05-07,false,2026-12-14
+DE,Germany,2027,DE-MV,Mecklenburg-Vorpommern,pentecost,2026/2027,2027-05-14,2027-05-18,false,2026-12-14
+DE,Germany,2027,DE-MV,Mecklenburg-Vorpommern,summer,2026/2027,2027-07-05,2027-08-14,false,2026-12-14
+DE,Germany,2027,DE-MV,Mecklenburg-Vorpommern,autumn,2027/2028,2027-10-14,2027-10-23,false,2026-12-14
+DE,Germany,2027,DE-MV,Mecklenburg-Vorpommern,christmas,2027/2028,2027-12-22,2028-01-04,false,2026-12-14
+DE,Germany,2027,DE-NI,Niedersachsen,winter,2026/2027,2027-02-01,2027-02-02,false,2026-12-14
+DE,Germany,2027,DE-NI,Niedersachsen,easter,2026/2027,2027-03-22,2027-04-03,false,2026-12-14
+DE,Germany,2027,DE-NI,Niedersachsen,pentecost,2026/2027,2027-05-07,2027-05-07,false,2026-12-14
+DE,Germany,2027,DE-NI,Niedersachsen,pentecost,2026/2027,2027-05-18,2027-05-18,false,2026-12-14
+DE,Germany,2027,DE-NI,Niedersachsen,summer,2026/2027,2027-07-08,2027-08-18,false,2026-12-14
+DE,Germany,2027,DE-NI,Niedersachsen,autumn,2027/2028,2027-10-16,2027-10-30,false,2026-12-14
+DE,Germany,2027,DE-NI,Niedersachsen,christmas,2027/2028,2027-12-23,2028-01-08,false,2026-12-14
+DE,Germany,2027,DE-NW,Nordrhein-Westfalen,easter,2026/2027,2027-03-22,2027-04-03,false,2026-12-14
+DE,Germany,2027,DE-NW,Nordrhein-Westfalen,pentecost,2026/2027,2027-05-18,2027-05-18,false,2026-12-14
+DE,Germany,2027,DE-NW,Nordrhein-Westfalen,summer,2026/2027,2027-07-19,2027-08-31,false,2026-12-14
+DE,Germany,2027,DE-NW,Nordrhein-Westfalen,autumn,2027/2028,2027-10-23,2027-11-06,false,2026-12-14
+DE,Germany,2027,DE-NW,Nordrhein-Westfalen,christmas,2027/2028,2027-12-24,2028-01-08,false,2026-12-14
+DE,Germany,2027,DE-RP,Rheinland-Pfalz,easter,2026/2027,2027-03-22,2027-04-02,false,2026-12-14
+DE,Germany,2027,DE-RP,Rheinland-Pfalz,summer,2026/2027,2027-06-28,2027-08-06,false,2026-12-14
+DE,Germany,2027,DE-RP,Rheinland-Pfalz,autumn,2027/2028,2027-10-04,2027-10-15,false,2026-12-14
+DE,Germany,2027,DE-RP,Rheinland-Pfalz,christmas,2027/2028,2027-12-23,2028-01-07,false,2026-12-14
+DE,Germany,2027,DE-SL,Saarland,winter,2026/2027,2027-02-08,2027-02-12,false,2026-12-14
+DE,Germany,2027,DE-SL,Saarland,easter,2026/2027,2027-03-30,2027-04-09,false,2026-12-14
+DE,Germany,2027,DE-SL,Saarland,summer,2026/2027,2027-06-28,2027-08-06,false,2026-12-14
+DE,Germany,2027,DE-SL,Saarland,autumn,2027/2028,2027-10-04,2027-10-15,false,2026-12-14
+DE,Germany,2027,DE-SL,Saarland,christmas,2027/2028,2027-12-20,2027-12-31,false,2026-12-14
+DE,Germany,2027,DE-SN,Sachsen,winter,2026/2027,2027-02-08,2027-02-19,false,2026-12-14
+DE,Germany,2027,DE-SN,Sachsen,easter,2026/2027,2027-03-26,2027-04-02,false,2026-12-14
+DE,Germany,2027,DE-SN,Sachsen,pentecost,2026/2027,2027-05-07,2027-05-07,true,2026-12-14
+DE,Germany,2027,DE-SN,Sachsen,pentecost,2026/2027,2027-05-15,2027-05-18,false,2026-12-14
+DE,Germany,2027,DE-SN,Sachsen,summer,2026/2027,2027-07-10,2027-08-20,false,2026-12-14
+DE,Germany,2027,DE-SN,Sachsen,autumn,2027/2028,2027-10-11,2027-10-23,false,2026-12-14
+DE,Germany,2027,DE-SN,Sachsen,christmas,2027/2028,2027-12-23,2028-01-01,false,2026-12-14
+DE,Germany,2027,DE-ST,Sachsen-Anhalt,winter,2026/2027,2027-02-01,2027-02-06,false,2026-12-14
+DE,Germany,2027,DE-ST,Sachsen-Anhalt,easter,2026/2027,2027-03-22,2027-03-27,false,2026-12-14
+DE,Germany,2027,DE-ST,Sachsen-Anhalt,pentecost,2026/2027,2027-05-15,2027-05-22,false,2026-12-14
+DE,Germany,2027,DE-ST,Sachsen-Anhalt,summer,2026/2027,2027-07-10,2027-08-20,false,2026-12-14
+DE,Germany,2027,DE-ST,Sachsen-Anhalt,autumn,2027/2028,2027-10-18,2027-10-23,false,2026-12-14
+DE,Germany,2027,DE-ST,Sachsen-Anhalt,christmas,2027/2028,2027-12-20,2027-12-31,false,2026-12-14
+DE,Germany,2027,DE-SH,Schleswig-Holstein,easter,2026/2027,2027-03-30,2027-04-10,false,2026-12-14
+DE,Germany,2027,DE-SH,Schleswig-Holstein,pentecost,2026/2027,2027-05-07,2027-05-07,false,2026-12-14
+DE,Germany,2027,DE-SH,Schleswig-Holstein,summer,2026/2027,2027-07-03,2027-08-14,false,2026-12-14
+DE,Germany,2027,DE-SH,Schleswig-Holstein,autumn,2027/2028,2027-10-11,2027-10-23,false,2026-12-14
+DE,Germany,2027,DE-SH,Schleswig-Holstein,christmas,2027/2028,2027-12-23,2028-01-08,false,2026-12-14
+DE,Germany,2027,DE-TH,Thüringen,winter,2026/2027,2027-02-01,2027-02-06,false,2026-12-14
+DE,Germany,2027,DE-TH,Thüringen,easter,2026/2027,2027-03-22,2027-04-03,false,2026-12-14
+DE,Germany,2027,DE-TH,Thüringen,pentecost,2026/2027,2027-05-07,2027-05-07,false,2026-12-14
+DE,Germany,2027,DE-TH,Thüringen,summer,2026/2027,2027-07-10,2027-08-20,false,2026-12-14
+DE,Germany,2027,DE-TH,Thüringen,autumn,2027/2028,2027-10-09,2027-10-23,false,2026-12-14
+DE,Germany,2027,DE-TH,Thüringen,christmas,2027/2028,2027-12-23,2027-12-31,false,2026-12-14
+DE,Germany,2028,DE-BW,Baden-Württemberg,easter,2027/2028,2028-04-13,2028-04-13,true,2026-12-14
+DE,Germany,2028,DE-BW,Baden-Württemberg,easter,2027/2028,2028-04-18,2028-04-22,false,2026-12-14
+DE,Germany,2028,DE-BW,Baden-Württemberg,pentecost,2027/2028,2028-06-06,2028-06-17,false,2026-12-14
+DE,Germany,2028,DE-BW,Baden-Württemberg,summer,2027/2028,2028-07-27,2028-09-09,false,2026-12-14
+DE,Germany,2028,DE-BY,Bayern,easter,2027/2028,2028-02-28,2028-03-03,false,2026-12-14
+DE,Germany,2028,DE-BY,Bayern,easter,2027/2028,2028-04-10,2028-04-21,false,2026-12-14
+DE,Germany,2028,DE-BY,Bayern,pentecost,2027/2028,2028-06-06,2028-06-16,false,2026-12-14
+DE,Germany,2028,DE-BY,Bayern,summer,2027/2028,2028-07-31,2028-09-11,false,2026-12-14
+DE,Germany,2028,DE-BE,Berlin,winter,2027/2028,2028-01-31,2028-02-05,false,2026-12-14
+DE,Germany,2028,DE-BE,Berlin,easter,2027/2028,2028-04-10,2028-04-22,false,2026-12-14
+DE,Germany,2028,DE-BE,Berlin,pentecost,2027/2028,2028-05-26,2028-05-26,true,2026-12-14
+DE,Germany,2028,DE-BE,Berlin,pentecost,2027/2028,2028-06-01,2028-06-02,false,2026-12-14
+DE,Germany,2028,DE-BE,Berlin,summer,2027/2028,2028-07-01,2028-08-12,false,2026-12-14
+DE,Germany,2028,DE-BB,Brandenburg,winter,2027/2028,2028-01-31,2028-02-05,false,2026-12-14
+DE,Germany,2028,DE-BB,Brandenburg,easter,2027/2028,2028-04-10,2028-04-22,false,2026-12-14
+DE,Germany,2028,DE-BB,Brandenburg,summer,2027/2028,2028-06-29,2028-08-12,false,2026-12-14
+DE,Germany,2028,DE-HB,Bremen,winter,2027/2028,2028-01-31,2028-02-01,false,2026-12-14
+DE,Germany,2028,DE-HB,Bremen,easter,2027/2028,2028-04-10,2028-04-22,false,2026-12-14
+DE,Germany,2028,DE-HB,Bremen,pentecost,2027/2028,2028-05-26,2028-05-26,false,2026-12-14
+DE,Germany,2028,DE-HB,Bremen,pentecost,2027/2028,2028-06-06,2028-06-06,false,2026-12-14
+DE,Germany,2028,DE-HB,Bremen,summer,2027/2028,2028-07-20,2028-08-30,false,2026-12-14
+DE,Germany,2028,DE-HH,Hamburg,winter,2027/2028,2028-01-28,2028-01-28,false,2026-12-14
+DE,Germany,2028,DE-HH,Hamburg,easter,2027/2028,2028-03-06,2028-03-17,false,2026-12-14
+DE,Germany,2028,DE-HH,Hamburg,pentecost,2027/2028,2028-05-22,2028-05-26,false,2026-12-14
+DE,Germany,2028,DE-HH,Hamburg,summer,2027/2028,2028-07-03,2028-08-11,false,2026-12-14
+DE,Germany,2028,DE-HE,Hessen,easter,2027/2028,2028-04-03,2028-04-14,false,2026-12-14
+DE,Germany,2028,DE-HE,Hessen,summer,2027/2028,2028-07-03,2028-08-11,false,2026-12-14
+DE,Germany,2028,DE-MV,Mecklenburg-Vorpommern,winter,2027/2028,2028-02-05,2028-02-17,false,2026-12-14
+DE,Germany,2028,DE-MV,Mecklenburg-Vorpommern,winter,2027/2028,2028-02-18,2028-02-18,true,2026-12-14
+DE,Germany,2028,DE-MV,Mecklenburg-Vorpommern,easter,2027/2028,2028-04-12,2028-04-21,false,2026-12-14
+DE,Germany,2028,DE-MV,Mecklenburg-Vorpommern,pentecost,2027/2028,2028-05-26,2028-05-26,false,2026-12-14
+DE,Germany,2028,DE-MV,Mecklenburg-Vorpommern,pentecost,2027/2028,2028-06-02,2028-06-06,false,2026-12-14
+DE,Germany,2028,DE-MV,Mecklenburg-Vorpommern,summer,2027/2028,2028-06-26,2028-08-05,false,2026-12-14
+DE,Germany,2028,DE-NI,Niedersachsen,winter,2027/2028,2028-01-31,2028-02-01,false,2026-12-14
+DE,Germany,2028,DE-NI,Niedersachsen,easter,2027/2028,2028-04-10,2028-04-22,false,2026-12-14
+DE,Germany,2028,DE-NI,Niedersachsen,pentecost,2027/2028,2028-05-26,2028-05-26,false,2026-12-14
+DE,Germany,2028,DE-NI,Niedersachsen,pentecost,2027/2028,2028-06-06,2028-06-06,false,2026-12-14
+DE,Germany,2028,DE-NI,Niedersachsen,summer,2027/2028,2028-07-20,2028-08-30,false,2026-12-14
+DE,Germany,2028,DE-NW,Nordrhein-Westfalen,easter,2027/2028,2028-04-10,2028-04-22,false,2026-12-14
+DE,Germany,2028,DE-NW,Nordrhein-Westfalen,summer,2027/2028,2028-07-10,2028-08-22,false,2026-12-14
+DE,Germany,2028,DE-RP,Rheinland-Pfalz,easter,2027/2028,2028-04-10,2028-04-21,false,2026-12-14
+DE,Germany,2028,DE-RP,Rheinland-Pfalz,summer,2027/2028,2028-07-03,2028-08-11,false,2026-12-14
+DE,Germany,2028,DE-SL,Saarland,winter,2027/2028,2028-02-21,2028-02-29,false,2026-12-14
+DE,Germany,2028,DE-SL,Saarland,easter,2027/2028,2028-04-12,2028-04-21,false,2026-12-14
+DE,Germany,2028,DE-SL,Saarland,summer,2027/2028,2028-07-03,2028-08-11,false,2026-12-14
+DE,Germany,2028,DE-SN,Sachsen,winter,2027/2028,2028-02-14,2028-02-26,false,2026-12-14
+DE,Germany,2028,DE-SN,Sachsen,easter,2027/2028,2028-04-14,2028-04-22,false,2026-12-14
+DE,Germany,2028,DE-SN,Sachsen,pentecost,2027/2028,2028-05-26,2028-05-26,true,2026-12-14
+DE,Germany,2028,DE-SN,Sachsen,summer,2027/2028,2028-07-22,2028-09-01,false,2026-12-14
+DE,Germany,2028,DE-ST,Sachsen-Anhalt,winter,2027/2028,2028-02-07,2028-02-12,false,2026-12-14
+DE,Germany,2028,DE-ST,Sachsen-Anhalt,easter,2027/2028,2028-04-10,2028-04-22,false,2026-12-14
+DE,Germany,2028,DE-ST,Sachsen-Anhalt,pentecost,2027/2028,2028-06-03,2028-06-10,false,2026-12-14
+DE,Germany,2028,DE-ST,Sachsen-Anhalt,summer,2027/2028,2028-07-22,2028-09-01,false,2026-12-14
+DE,Germany,2028,DE-SH,Schleswig-Holstein,easter,2027/2028,2028-04-03,2028-04-15,false,2026-12-14
+DE,Germany,2028,DE-SH,Schleswig-Holstein,pentecost,2027/2028,2028-05-26,2028-05-26,false,2026-12-14
+DE,Germany,2028,DE-SH,Schleswig-Holstein,summer,2027/2028,2028-06-24,2028-08-04,false,2026-12-14
+DE,Germany,2028,DE-TH,Thüringen,winter,2027/2028,2028-02-07,2028-02-12,false,2026-12-14
+DE,Germany,2028,DE-TH,Thüringen,easter,2027/2028,2028-04-03,2028-04-15,false,2026-12-14
+DE,Germany,2028,DE-TH,Thüringen,pentecost,2027/2028,2028-05-26,2028-05-26,false,2026-12-14
+DE,Germany,2028,DE-TH,Thüringen,summer,2027/2028,2028-07-22,2028-09-01,false,2026-12-14
+AT,Austria,2026,AT-1,Burgenland,winter,2025/2026,2026-02-09,2026-02-14,false,2026-12-17
+AT,Austria,2026,AT-1,Burgenland,easter,2025/2026,2026-03-28,2026-04-06,false,2026-12-17
+AT,Austria,2026,AT-1,Burgenland,pentecost,2025/2026,2026-05-23,2026-05-25,false,2026-12-17
+AT,Austria,2026,AT-1,Burgenland,summer,2025/2026,2026-07-04,2026-09-06,false,2026-12-17
+AT,Austria,2026,AT-1,Burgenland,autumn,2026/2027,2026-10-27,2026-10-31,false,2026-12-17
+AT,Austria,2026,AT-1,Burgenland,christmas,2026/2027,2026-12-24,2027-01-06,false,2026-12-17
+AT,Austria,2026,AT-2,Kärnten,winter,2025/2026,2026-02-09,2026-02-14,false,2026-12-17
+AT,Austria,2026,AT-2,Kärnten,easter,2025/2026,2026-03-28,2026-04-06,false,2026-12-17
+AT,Austria,2026,AT-2,Kärnten,pentecost,2025/2026,2026-05-23,2026-05-25,false,2026-12-17
+AT,Austria,2026,AT-2,Kärnten,summer,2025/2026,2026-07-11,2026-09-13,false,2026-12-17
+AT,Austria,2026,AT-2,Kärnten,autumn,2026/2027,2026-10-27,2026-10-31,false,2026-12-17
+AT,Austria,2026,AT-2,Kärnten,christmas,2026/2027,2026-12-24,2027-01-06,false,2026-12-17
+AT,Austria,2026,AT-3,Niederösterreich,winter,2025/2026,2026-02-02,2026-02-07,false,2026-12-17
+AT,Austria,2026,AT-3,Niederösterreich,easter,2025/2026,2026-03-28,2026-04-06,false,2026-12-17
+AT,Austria,2026,AT-3,Niederösterreich,pentecost,2025/2026,2026-05-23,2026-05-25,false,2026-12-17
+AT,Austria,2026,AT-3,Niederösterreich,summer,2025/2026,2026-07-04,2026-09-06,false,2026-12-17
+AT,Austria,2026,AT-3,Niederösterreich,autumn,2026/2027,2026-10-27,2026-10-31,false,2026-12-17
+AT,Austria,2026,AT-3,Niederösterreich,christmas,2026/2027,2026-12-24,2027-01-06,false,2026-12-17
+AT,Austria,2026,AT-4,Oberösterreich,winter,2025/2026,2026-02-16,2026-02-21,false,2026-12-17
+AT,Austria,2026,AT-4,Oberösterreich,easter,2025/2026,2026-03-28,2026-04-06,false,2026-12-17
+AT,Austria,2026,AT-4,Oberösterreich,pentecost,2025/2026,2026-05-23,2026-05-25,false,2026-12-17
+AT,Austria,2026,AT-4,Oberösterreich,summer,2025/2026,2026-07-11,2026-09-13,false,2026-12-17
+AT,Austria,2026,AT-4,Oberösterreich,autumn,2026/2027,2026-10-27,2026-10-31,false,2026-12-17
+AT,Austria,2026,AT-4,Oberösterreich,christmas,2026/2027,2026-12-24,2027-01-06,false,2026-12-17
+AT,Austria,2026,AT-5,Salzburg,winter,2025/2026,2026-02-09,2026-02-14,false,2026-12-17
+AT,Austria,2026,AT-5,Salzburg,easter,2025/2026,2026-03-28,2026-04-06,false,2026-12-17
+AT,Austria,2026,AT-5,Salzburg,pentecost,2025/2026,2026-05-23,2026-05-25,false,2026-12-17
+AT,Austria,2026,AT-5,Salzburg,summer,2025/2026,2026-07-11,2026-09-13,false,2026-12-17
+AT,Austria,2026,AT-5,Salzburg,autumn,2026/2027,2026-10-27,2026-10-31,false,2026-12-17
+AT,Austria,2026,AT-5,Salzburg,christmas,2026/2027,2026-12-24,2027-01-06,false,2026-12-17
+AT,Austria,2026,AT-6,Steiermark,winter,2025/2026,2026-02-16,2026-02-21,false,2026-12-17
+AT,Austria,2026,AT-6,Steiermark,easter,2025/2026,2026-03-28,2026-04-06,false,2026-12-17
+AT,Austria,2026,AT-6,Steiermark,pentecost,2025/2026,2026-05-23,2026-05-25,false,2026-12-17
+AT,Austria,2026,AT-6,Steiermark,summer,2025/2026,2026-07-11,2026-09-13,false,2026-12-17
+AT,Austria,2026,AT-6,Steiermark,autumn,2026/2027,2026-10-27,2026-10-31,false,2026-12-17
+AT,Austria,2026,AT-6,Steiermark,christmas,2026/2027,2026-12-24,2027-01-06,false,2026-12-17
+AT,Austria,2026,AT-7,Tirol,winter,2025/2026,2026-02-09,2026-02-14,false,2026-12-17
+AT,Austria,2026,AT-7,Tirol,easter,2025/2026,2026-03-28,2026-04-06,false,2026-12-17
+AT,Austria,2026,AT-7,Tirol,pentecost,2025/2026,2026-05-23,2026-05-25,false,2026-12-17
+AT,Austria,2026,AT-7,Tirol,summer,2025/2026,2026-07-11,2026-09-13,false,2026-12-17
+AT,Austria,2026,AT-7,Tirol,autumn,2026/2027,2026-10-27,2026-10-31,false,2026-12-17
+AT,Austria,2026,AT-7,Tirol,christmas,2026/2027,2026-12-24,2027-01-06,false,2026-12-17
+AT,Austria,2026,AT-8,Vorarlberg,winter,2025/2026,2026-02-09,2026-02-14,false,2026-12-17
+AT,Austria,2026,AT-8,Vorarlberg,easter,2025/2026,2026-03-28,2026-04-06,false,2026-12-17
+AT,Austria,2026,AT-8,Vorarlberg,pentecost,2025/2026,2026-05-23,2026-05-25,false,2026-12-17
+AT,Austria,2026,AT-8,Vorarlberg,summer,2025/2026,2026-07-11,2026-09-13,false,2026-12-17
+AT,Austria,2026,AT-8,Vorarlberg,autumn,2026/2027,2026-10-27,2026-10-31,false,2026-12-17
+AT,Austria,2026,AT-8,Vorarlberg,christmas,2026/2027,2026-12-24,2027-01-06,false,2026-12-17
+AT,Austria,2026,AT-9,Wien,winter,2025/2026,2026-02-02,2026-02-07,false,2026-12-17
+AT,Austria,2026,AT-9,Wien,easter,2025/2026,2026-03-28,2026-04-06,false,2026-12-17
+AT,Austria,2026,AT-9,Wien,pentecost,2025/2026,2026-05-23,2026-05-25,false,2026-12-17
+AT,Austria,2026,AT-9,Wien,summer,2025/2026,2026-07-04,2026-09-06,false,2026-12-17
+AT,Austria,2026,AT-9,Wien,autumn,2026/2027,2026-10-27,2026-10-31,false,2026-12-17
+AT,Austria,2026,AT-9,Wien,christmas,2026/2027,2026-12-24,2027-01-06,false,2026-12-17
+AT,Austria,2027,AT-1,Burgenland,winter,2026/2027,2027-02-08,2027-02-13,false,2026-12-17
+AT,Austria,2027,AT-1,Burgenland,easter,2026/2027,2027-03-20,2027-03-29,false,2026-12-17
+AT,Austria,2027,AT-1,Burgenland,pentecost,2026/2027,2027-05-15,2027-05-17,false,2026-12-17
+AT,Austria,2027,AT-1,Burgenland,summer,2026/2027,2027-07-03,2027-09-05,false,2026-12-17
+AT,Austria,2027,AT-2,Kärnten,winter,2026/2027,2027-02-08,2027-02-13,false,2026-12-17
+AT,Austria,2027,AT-2,Kärnten,easter,2026/2027,2027-03-20,2027-03-29,false,2026-12-17
+AT,Austria,2027,AT-2,Kärnten,pentecost,2026/2027,2027-05-15,2027-05-17,false,2026-12-17
+AT,Austria,2027,AT-2,Kärnten,summer,2026/2027,2027-07-10,2027-09-12,false,2026-12-17
+AT,Austria,2027,AT-3,Niederösterreich,winter,2026/2027,2027-02-01,2027-02-06,false,2026-12-17
+AT,Austria,2027,AT-3,Niederösterreich,easter,2026/2027,2027-03-20,2027-03-29,false,2026-12-17
+AT,Austria,2027,AT-3,Niederösterreich,pentecost,2026/2027,2027-05-15,2027-05-17,false,2026-12-17
+AT,Austria,2027,AT-3,Niederösterreich,summer,2026/2027,2027-07-03,2027-09-05,false,2026-12-17
+AT,Austria,2027,AT-4,Oberösterreich,winter,2026/2027,2027-02-15,2027-02-20,false,2026-12-17
+AT,Austria,2027,AT-4,Oberösterreich,easter,2026/2027,2027-03-20,2027-03-29,false,2026-12-17
+AT,Austria,2027,AT-4,Oberösterreich,pentecost,2026/2027,2027-05-15,2027-05-17,false,2026-12-17
+AT,Austria,2027,AT-4,Oberösterreich,summer,2026/2027,2027-07-10,2027-09-12,false,2026-12-17
+AT,Austria,2027,AT-5,Salzburg,winter,2026/2027,2027-02-15,2027-02-20,false,2026-12-17
+AT,Austria,2027,AT-5,Salzburg,easter,2026/2027,2027-03-20,2027-03-29,false,2026-12-17
+AT,Austria,2027,AT-5,Salzburg,pentecost,2026/2027,2027-05-15,2027-05-17,false,2026-12-17
+AT,Austria,2027,AT-5,Salzburg,summer,2026/2027,2027-07-10,2027-09-12,false,2026-12-17
+AT,Austria,2027,AT-6,Steiermark,winter,2026/2027,2027-02-15,2027-02-20,false,2026-12-17
+AT,Austria,2027,AT-6,Steiermark,easter,2026/2027,2027-03-20,2027-03-29,false,2026-12-17
+AT,Austria,2027,AT-6,Steiermark,pentecost,2026/2027,2027-05-15,2027-05-17,false,2026-12-17
+AT,Austria,2027,AT-6,Steiermark,summer,2026/2027,2027-07-10,2027-09-12,false,2026-12-17
+AT,Austria,2027,AT-7,Tirol,winter,2026/2027,2027-02-15,2027-02-20,false,2026-12-17
+AT,Austria,2027,AT-7,Tirol,easter,2026/2027,2027-03-20,2027-03-29,false,2026-12-17
+AT,Austria,2027,AT-7,Tirol,pentecost,2026/2027,2027-05-15,2027-05-17,false,2026-12-17
+AT,Austria,2027,AT-7,Tirol,summer,2026/2027,2027-07-10,2027-09-12,false,2026-12-17
+AT,Austria,2027,AT-8,Vorarlberg,winter,2026/2027,2027-02-15,2027-02-20,false,2026-12-17
+AT,Austria,2027,AT-8,Vorarlberg,easter,2026/2027,2027-03-20,2027-03-29,false,2026-12-17
+AT,Austria,2027,AT-8,Vorarlberg,pentecost,2026/2027,2027-05-15,2027-05-17,false,2026-12-17
+AT,Austria,2027,AT-8,Vorarlberg,summer,2026/2027,2027-07-10,2027-09-12,false,2026-12-17
+AT,Austria,2027,AT-9,Wien,winter,2026/2027,2027-02-01,2027-02-06,false,2026-12-17
+AT,Austria,2027,AT-9,Wien,easter,2026/2027,2027-03-20,2027-03-29,false,2026-12-17
+AT,Austria,2027,AT-9,Wien,pentecost,2026/2027,2027-05-15,2027-05-17,false,2026-12-17
+AT,Austria,2027,AT-9,Wien,summer,2026/2027,2027-07-03,2027-09-05,false,2026-12-17
+CH,Switzerland,2027,CH-AG,Aargau,easter,2027,2027-04-10,2027-04-25,false,2026-12-26
+CH,Switzerland,2027,CH-AG,Aargau,summer,2027,2027-07-17,2027-08-08,false,2026-12-26
+CH,Switzerland,2027,CH-AG,Aargau,autumn,2027,2027-10-02,2027-10-17,false,2026-12-26
+CH,Switzerland,2027,CH-AG,Aargau,christmas,2027,2027-12-24,2028-01-09,false,2026-12-26
+CH,Switzerland,2027,CH-AI,Appenzell Innerrhoden,winter,2027,2027-01-30,2027-02-14,false,2026-12-26
+CH,Switzerland,2027,CH-AI,Appenzell Innerrhoden,easter,2027,2027-04-10,2027-04-25,false,2026-12-26
+CH,Switzerland,2027,CH-AI,Appenzell Innerrhoden,summer,2027,2027-07-03,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-AI,Appenzell Innerrhoden,autumn,2027,2027-10-02,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-AI,Appenzell Innerrhoden,christmas,2027,2027-12-18,2028-01-02,false,2026-12-26
+CH,Switzerland,2027,CH-AR,Appenzell Ausserrhoden,easter,2027,2027-04-10,2027-04-25,false,2026-12-26
+CH,Switzerland,2027,CH-AR,Appenzell Ausserrhoden,summer,2027,2027-07-10,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-AR,Appenzell Ausserrhoden,autumn,2027,2027-10-09,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-AR,Appenzell Ausserrhoden,christmas,2027,2027-12-18,2028-01-02,false,2026-12-26
+CH,Switzerland,2027,CH-BE,Bern,easter,2027,2027-03-26,2027-04-25,false,2026-12-26
+CH,Switzerland,2027,CH-BE,Bern,summer,2027,2027-07-03,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-BE,Bern,autumn,2027,2027-09-25,2027-10-17,false,2026-12-26
+CH,Switzerland,2027,CH-BE,Bern,christmas,2027,2027-12-24,2028-01-09,false,2026-12-26
+CH,Switzerland,2027,CH-BL,Basel-Landschaft,winter,2027,2027-02-06,2027-02-21,false,2026-12-26
+CH,Switzerland,2027,CH-BL,Basel-Landschaft,easter,2027,2027-03-20,2027-04-04,false,2026-12-26
+CH,Switzerland,2027,CH-BL,Basel-Landschaft,summer,2027,2027-07-03,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-BL,Basel-Landschaft,autumn,2027,2027-10-02,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-BL,Basel-Landschaft,christmas,2027,2027-12-18,2028-01-02,false,2026-12-26
+CH,Switzerland,2027,CH-BS,Basel-Stadt,winter,2027,2027-02-06,2027-02-21,false,2026-12-26
+CH,Switzerland,2027,CH-BS,Basel-Stadt,easter,2027,2027-03-20,2027-04-04,false,2026-12-26
+CH,Switzerland,2027,CH-BS,Basel-Stadt,summer,2027,2027-07-03,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-BS,Basel-Stadt,autumn,2027,2027-10-02,2027-10-17,false,2026-12-26
+CH,Switzerland,2027,CH-BS,Basel-Stadt,christmas,2027,2027-12-18,2028-01-02,false,2026-12-26
+CH,Switzerland,2027,CH-FR,Freiburg,winter,2027,2027-02-06,2027-02-14,false,2026-12-26
+CH,Switzerland,2027,CH-FR,Freiburg,easter,2027,2027-03-26,2027-04-11,false,2026-12-26
+CH,Switzerland,2027,CH-FR,Freiburg,summer,2027,2027-07-03,2027-08-25,false,2026-12-26
+CH,Switzerland,2027,CH-FR,Freiburg,autumn,2027,2027-10-16,2027-11-01,false,2026-12-26
+CH,Switzerland,2027,CH-FR,Freiburg,christmas,2027,2027-12-18,2028-01-02,false,2026-12-26
+CH,Switzerland,2027,CH-GE,Genf,winter,2027,2027-02-13,2027-02-21,false,2026-12-26
+CH,Switzerland,2027,CH-GE,Genf,easter,2027,2027-03-26,2027-04-11,false,2026-12-26
+CH,Switzerland,2027,CH-GE,Genf,summer,2027,2027-07-03,2027-08-25,false,2026-12-26
+CH,Switzerland,2027,CH-GE,Genf,autumn,2027,2027-10-23,2027-10-31,false,2026-12-26
+CH,Switzerland,2027,CH-GE,Genf,christmas,2027,2027-12-24,2028-01-09,false,2026-12-26
+CH,Switzerland,2027,CH-GL,Glarus,winter,2027,2027-01-30,2027-02-07,false,2026-12-26
+CH,Switzerland,2027,CH-GL,Glarus,easter,2027,2027-04-01,2027-04-18,false,2026-12-26
+CH,Switzerland,2027,CH-GL,Glarus,summer,2027,2027-07-03,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-GL,Glarus,autumn,2027,2027-10-09,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-GL,Glarus,christmas,2027,2027-12-24,2028-01-09,false,2026-12-26
+CH,Switzerland,2027,CH-GR,Graubünden,autumn,2027,2027-10-09,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-GR,Graubünden,christmas,2027,2027-12-23,2028-01-05,false,2026-12-26
+CH,Switzerland,2027,CH-JU,Jura,winter,2027,2027-02-13,2027-02-21,false,2026-12-26
+CH,Switzerland,2027,CH-JU,Jura,easter,2027,2027-03-26,2027-04-11,false,2026-12-26
+CH,Switzerland,2027,CH-JU,Jura,summer,2027,2027-07-03,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-JU,Jura,autumn,2027,2027-10-02,2027-10-17,false,2026-12-26
+CH,Switzerland,2027,CH-JU,Jura,christmas,2027,2027-12-24,2028-01-09,false,2026-12-26
+CH,Switzerland,2027,CH-LU,Luzern,winter,2027,2027-01-30,2027-02-14,false,2026-12-26
+CH,Switzerland,2027,CH-LU,Luzern,easter,2027,2027-03-26,2027-04-11,false,2026-12-26
+CH,Switzerland,2027,CH-LU,Luzern,summer,2027,2027-07-03,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-LU,Luzern,autumn,2027,2027-09-25,2027-10-10,false,2026-12-26
+CH,Switzerland,2027,CH-LU,Luzern,christmas,2027,2027-12-18,2028-01-02,false,2026-12-26
+CH,Switzerland,2027,CH-NE,Neuenburg,winter,2027,2027-02-27,2027-03-07,false,2026-12-26
+CH,Switzerland,2027,CH-NE,Neuenburg,easter,2027,2027-03-26,2027-04-11,false,2026-12-26
+CH,Switzerland,2027,CH-NE,Neuenburg,summer,2027,2027-07-03,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-NE,Neuenburg,autumn,2027,2027-10-02,2027-10-17,false,2026-12-26
+CH,Switzerland,2027,CH-NE,Neuenburg,christmas,2027,2027-12-23,2028-01-09,false,2026-12-26
+CH,Switzerland,2027,CH-NW,Nidwalden,winter,2027,2027-01-30,2027-02-14,false,2026-12-26
+CH,Switzerland,2027,CH-NW,Nidwalden,easter,2027,2027-03-26,2027-04-11,false,2026-12-26
+CH,Switzerland,2027,CH-NW,Nidwalden,summer,2027,2027-07-03,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-NW,Nidwalden,autumn,2027,2027-09-25,2027-10-10,false,2026-12-26
+CH,Switzerland,2027,CH-NW,Nidwalden,christmas,2027,2027-12-18,2028-01-02,false,2026-12-26
+CH,Switzerland,2027,CH-OW,Obwalden,winter,2027,2027-01-30,2027-02-14,false,2026-12-26
+CH,Switzerland,2027,CH-OW,Obwalden,easter,2027,2027-03-26,2027-04-11,false,2026-12-26
+CH,Switzerland,2027,CH-OW,Obwalden,summer,2027,2027-06-26,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-OW,Obwalden,autumn,2027,2027-09-25,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-OW,Obwalden,christmas,2027,2027-12-24,2028-01-06,false,2026-12-26
+CH,Switzerland,2027,CH-SG,St. Gallen,easter,2027,2027-04-10,2027-04-25,false,2026-12-26
+CH,Switzerland,2027,CH-SG,St. Gallen,summer,2027,2027-07-10,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-SG,St. Gallen,autumn,2027,2027-10-02,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-SG,St. Gallen,christmas,2027,2027-12-18,2028-01-02,false,2026-12-26
+CH,Switzerland,2027,CH-SH,Schaffhausen,winter,2027,2027-01-30,2027-02-14,false,2026-12-26
+CH,Switzerland,2027,CH-SH,Schaffhausen,easter,2027,2027-04-17,2027-05-02,false,2026-12-26
+CH,Switzerland,2027,CH-SH,Schaffhausen,summer,2027,2027-07-10,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-SH,Schaffhausen,autumn,2027,2027-10-02,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-SH,Schaffhausen,christmas,2027,2027-12-24,2028-01-02,false,2026-12-26
+CH,Switzerland,2027,CH-SO,Solothurn,winter,2027,2027-02-06,2027-02-21,false,2026-12-26
+CH,Switzerland,2027,CH-SO,Solothurn,easter,2027,2027-04-10,2027-04-25,false,2026-12-26
+CH,Switzerland,2027,CH-SO,Solothurn,summer,2027,2027-07-10,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-SO,Solothurn,autumn,2027,2027-10-02,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-SO,Solothurn,christmas,2027,2027-12-25,2028-01-09,false,2026-12-26
+CH,Switzerland,2027,CH-SZ,Schwyz,winter,2027,2027-02-27,2027-03-07,false,2026-12-26
+CH,Switzerland,2027,CH-SZ,Schwyz,easter,2027,2027-05-01,2027-05-16,false,2026-12-26
+CH,Switzerland,2027,CH-SZ,Schwyz,summer,2027,2027-07-10,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-SZ,Schwyz,autumn,2027,2027-10-02,2027-10-17,false,2026-12-26
+CH,Switzerland,2027,CH-SZ,Schwyz,christmas,2027,2027-12-25,2028-01-06,false,2026-12-26
+CH,Switzerland,2027,CH-TG,Thurgau,winter,2027,2027-01-30,2027-02-07,false,2026-12-26
+CH,Switzerland,2027,CH-TG,Thurgau,easter,2027,2027-03-26,2027-04-11,false,2026-12-26
+CH,Switzerland,2027,CH-TG,Thurgau,easter,2027,2027-05-06,2027-05-17,false,2026-12-26
+CH,Switzerland,2027,CH-TG,Thurgau,summer,2027,2027-07-10,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-TG,Thurgau,autumn,2027,2027-10-09,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-TG,Thurgau,christmas,2027,2027-12-18,2028-01-02,false,2026-12-26
+CH,Switzerland,2027,CH-TI,Tessin,winter,2027,2027-02-06,2027-02-14,false,2026-12-26
+CH,Switzerland,2027,CH-TI,Tessin,easter,2027,2027-03-26,2027-04-04,false,2026-12-26
+CH,Switzerland,2027,CH-TI,Tessin,summer,2027,2027-06-17,2027-08-29,false,2026-12-26
+CH,Switzerland,2027,CH-TI,Tessin,autumn,2027,2027-10-30,2027-11-07,false,2026-12-26
+CH,Switzerland,2027,CH-TI,Tessin,christmas,2027,2027-12-24,2028-01-09,false,2026-12-26
+CH,Switzerland,2027,CH-UR,Uri,winter,2027,2027-02-27,2027-03-07,false,2026-12-26
+CH,Switzerland,2027,CH-UR,Uri,easter,2027,2027-05-01,2027-05-17,false,2026-12-26
+CH,Switzerland,2027,CH-UR,Uri,summer,2027,2027-07-03,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-UR,Uri,autumn,2027,2027-10-02,2027-10-17,false,2026-12-26
+CH,Switzerland,2027,CH-UR,Uri,christmas,2027,2027-12-24,2028-01-09,false,2026-12-26
+CH,Switzerland,2027,CH-VD,Waadt,winter,2027,2027-02-06,2027-02-14,false,2026-12-26
+CH,Switzerland,2027,CH-VD,Waadt,easter,2027,2027-03-26,2027-04-11,false,2026-12-26
+CH,Switzerland,2027,CH-VD,Waadt,summer,2027,2027-07-03,2027-08-22,false,2026-12-26
+CH,Switzerland,2027,CH-VD,Waadt,autumn,2027,2027-10-09,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-VD,Waadt,christmas,2027,2027-12-24,2028-01-09,false,2026-12-26
+CH,Switzerland,2027,CH-VS,Wallis,winter,2027,2027-02-06,2027-03-07,false,2026-12-26
+CH,Switzerland,2027,CH-VS,Wallis,easter,2027,2027-03-26,2027-05-09,false,2026-12-26
+CH,Switzerland,2027,CH-VS,Wallis,summer,2027,2027-06-26,2027-08-18,false,2026-12-26
+CH,Switzerland,2027,CH-VS,Wallis,autumn,2027,2027-10-09,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-VS,Wallis,christmas,2027,2027-12-23,2028-01-09,false,2026-12-26
+CH,Switzerland,2027,CH-ZG,Zug,winter,2027,2027-02-06,2027-02-21,false,2026-12-26
+CH,Switzerland,2027,CH-ZG,Zug,easter,2027,2027-04-17,2027-05-02,false,2026-12-26
+CH,Switzerland,2027,CH-ZG,Zug,summer,2027,2027-07-03,2027-08-15,false,2026-12-26
+CH,Switzerland,2027,CH-ZG,Zug,autumn,2027,2027-10-02,2027-10-17,false,2026-12-26
+CH,Switzerland,2027,CH-ZG,Zug,christmas,2027,2027-12-23,2028-01-05,false,2026-12-26
+CH,Switzerland,2027,CH-ZH,Zürich,easter,2027,2027-04-24,2027-05-09,false,2026-12-26
+CH,Switzerland,2027,CH-ZH,Zürich,summer,2027,2027-07-17,2027-08-22,false,2026-12-26
+CH,Switzerland,2027,CH-ZH,Zürich,autumn,2027,2027-10-09,2027-10-24,false,2026-12-26
+CH,Switzerland,2027,CH-ZH,Zürich,christmas,2027,2027-12-18,2028-01-02,false,2026-12-26
+FR,France,2025,FR-ZA,Zone A,winter,2024/2025,2025-02-22,2025-03-09,false,2026-12-17
+FR,France,2025,FR-ZA,Zone A,easter,2024/2025,2025-04-19,2025-05-04,false,2026-12-17
+FR,France,2025,FR-ZA,Zone A,pentecost,2024/2025,2025-05-29,2025-06-01,false,2026-12-17
+FR,France,2025,FR-ZA,Zone A,summer,2024/2025,2025-07-05,2025-08-31,false,2026-12-17
+FR,France,2025,FR-ZA,Zone A,autumn,2025/2026,2025-10-18,2025-11-02,false,2026-12-17
+FR,France,2025,FR-ZA,Zone A,christmas,2025/2026,2025-12-20,2026-01-04,false,2026-12-17
+FR,France,2025,FR-ZB,Zone B,winter,2024/2025,2025-02-08,2025-02-23,false,2026-12-17
+FR,France,2025,FR-ZB,Zone B,easter,2024/2025,2025-04-05,2025-04-21,false,2026-12-17
+FR,France,2025,FR-ZB,Zone B,pentecost,2024/2025,2025-05-29,2025-06-01,false,2026-12-17
+FR,France,2025,FR-ZB,Zone B,summer,2024/2025,2025-07-05,2025-08-31,false,2026-12-17
+FR,France,2025,FR-ZB,Zone B,autumn,2025/2026,2025-10-18,2025-11-02,false,2026-12-17
+FR,France,2025,FR-ZB,Zone B,christmas,2025/2026,2025-12-20,2026-01-04,false,2026-12-17
+FR,France,2025,FR-ZC,Zone C,winter,2024/2025,2025-02-15,2025-03-02,false,2026-12-17
+FR,France,2025,FR-ZC,Zone C,easter,2024/2025,2025-04-12,2025-04-27,false,2026-12-17
+FR,France,2025,FR-ZC,Zone C,pentecost,2024/2025,2025-05-29,2025-06-01,false,2026-12-17
+FR,France,2025,FR-ZC,Zone C,summer,2024/2025,2025-07-05,2025-08-31,false,2026-12-17
+FR,France,2025,FR-ZC,Zone C,autumn,2025/2026,2025-10-18,2025-11-02,false,2026-12-17
+FR,France,2025,FR-ZC,Zone C,christmas,2025/2026,2025-12-20,2026-01-04,false,2026-12-17
+FR,France,2026,FR-ZA,Zone A,winter,2025/2026,2026-02-07,2026-02-22,false,2026-12-17
+FR,France,2026,FR-ZA,Zone A,easter,2025/2026,2026-04-04,2026-04-19,false,2026-12-17
+FR,France,2026,FR-ZA,Zone A,pentecost,2025/2026,2026-05-14,2026-05-17,false,2026-12-17
+FR,France,2026,FR-ZA,Zone A,summer,2025/2026,2026-07-04,2026-08-31,false,2026-12-17
+FR,France,2026,FR-ZA,Zone A,autumn,2026/2027,2026-10-17,2026-11-01,false,2026-12-17
+FR,France,2026,FR-ZA,Zone A,christmas,2026/2027,2026-12-19,2027-01-03,false,2026-12-17
+FR,France,2026,FR-ZB,Zone B,winter,2025/2026,2026-02-14,2026-03-01,false,2026-12-17
+FR,France,2026,FR-ZB,Zone B,easter,2025/2026,2026-04-11,2026-04-26,false,2026-12-17
+FR,France,2026,FR-ZB,Zone B,pentecost,2025/2026,2026-05-14,2026-05-17,false,2026-12-17
+FR,France,2026,FR-ZB,Zone B,summer,2025/2026,2026-07-04,2026-08-31,false,2026-12-17
+FR,France,2026,FR-ZB,Zone B,autumn,2026/2027,2026-10-17,2026-11-01,false,2026-12-17
+FR,France,2026,FR-ZB,Zone B,christmas,2026/2027,2026-12-19,2027-01-03,false,2026-12-17
+FR,France,2026,FR-ZC,Zone C,winter,2025/2026,2026-02-21,2026-03-08,false,2026-12-17
+FR,France,2026,FR-ZC,Zone C,easter,2025/2026,2026-04-18,2026-05-03,false,2026-12-17
+FR,France,2026,FR-ZC,Zone C,pentecost,2025/2026,2026-05-14,2026-05-17,false,2026-12-17
+FR,France,2026,FR-ZC,Zone C,summer,2025/2026,2026-07-04,2026-08-31,false,2026-12-17
+FR,France,2026,FR-ZC,Zone C,autumn,2026/2027,2026-10-17,2026-11-01,false,2026-12-17
+FR,France,2026,FR-ZC,Zone C,christmas,2026/2027,2026-12-19,2027-01-03,false,2026-12-17
+FR,France,2027,FR-ZA,Zone A,winter,2026/2027,2027-02-13,2027-02-28,false,2026-12-17
+FR,France,2027,FR-ZA,Zone A,easter,2026/2027,2027-04-10,2027-04-25,false,2026-12-17
+FR,France,2027,FR-ZA,Zone A,pentecost,2026/2027,2027-05-06,2027-05-09,false,2026-12-17
+FR,France,2027,FR-ZA,Zone A,summer,2026/2027,2027-07-03,2027-09-01,false,2026-12-17
+FR,France,2027,FR-ZA,Zone A,autumn,2027/2028,2027-10-23,2027-11-07,false,2026-12-17
+FR,France,2027,FR-ZA,Zone A,christmas,2027/2028,2027-12-18,2028-01-02,false,2026-12-17
+FR,France,2027,FR-ZB,Zone B,winter,2026/2027,2027-02-20,2027-03-07,false,2026-12-17
+FR,France,2027,FR-ZB,Zone B,easter,2026/2027,2027-04-17,2027-05-02,false,2026-12-17
+FR,France,2027,FR-ZB,Zone B,pentecost,2026/2027,2027-05-06,2027-05-09,false,2026-12-17
+FR,France,2027,FR-ZB,Zone B,summer,2026/2027,2027-07-03,2027-09-01,false,2026-12-17
+FR,France,2027,FR-ZB,Zone B,autumn,2027/2028,2027-10-23,2027-11-07,false,2026-12-17
+FR,France,2027,FR-ZB,Zone B,christmas,2027/2028,2027-12-18,2028-01-02,false,2026-12-17
+FR,France,2027,FR-ZC,Zone C,winter,2026/2027,2027-02-06,2027-02-21,false,2026-12-17
+FR,France,2027,FR-ZC,Zone C,easter,2026/2027,2027-04-03,2027-04-18,false,2026-12-17
+FR,France,2027,FR-ZC,Zone C,pentecost,2026/2027,2027-05-06,2027-05-09,false,2026-12-17
+FR,France,2027,FR-ZC,Zone C,summer,2026/2027,2027-07-03,2027-09-01,false,2026-12-17
+FR,France,2027,FR-ZC,Zone C,autumn,2027/2028,2027-10-23,2027-11-07,false,2026-12-17
+FR,France,2027,FR-ZC,Zone C,christmas,2027/2028,2027-12-18,2028-01-02,false,2026-12-17
+FR,France,2028,FR-ZA,Zone A,winter,2027/2028,2028-02-19,2028-03-05,false,2026-12-17
+FR,France,2028,FR-ZA,Zone A,easter,2027/2028,2028-04-22,2028-05-08,false,2026-12-17
+FR,France,2028,FR-ZA,Zone A,pentecost,2027/2028,2028-05-25,2028-05-28,false,2026-12-17
+FR,France,2028,FR-ZB,Zone B,winter,2027/2028,2028-02-05,2028-02-20,false,2026-12-17
+FR,France,2028,FR-ZB,Zone B,easter,2027/2028,2028-04-08,2028-04-23,false,2026-12-17
+FR,France,2028,FR-ZB,Zone B,pentecost,2027/2028,2028-05-25,2028-05-28,false,2026-12-17
+FR,France,2028,FR-ZC,Zone C,winter,2027/2028,2028-02-12,2028-02-27,false,2026-12-17
+FR,France,2028,FR-ZC,Zone C,easter,2027/2028,2028-04-15,2028-05-01,false,2026-12-17
+FR,France,2028,FR-ZC,Zone C,pentecost,2027/2028,2028-05-25,2028-05-28,false,2026-12-17
+PT,Portugal,2027,PT-1,Pré-escolar e 1.º ciclo,winter,2026/2027,2027-02-08,2027-02-10,false,2026-12-19
+PT,Portugal,2027,PT-1,Pré-escolar e 1.º ciclo,easter,2026/2027,2027-03-22,2027-04-02,false,2026-12-19
+PT,Portugal,2027,PT-1,Pré-escolar e 1.º ciclo,summer,2026/2027,2027-07-01,2027-09-12,false,2026-12-19
+PT,Portugal,2027,PT-1,Pré-escolar e 1.º ciclo,christmas,2027/2028,2027-12-20,2027-12-31,false,2026-12-19
+PT,Portugal,2027,PT-2,5.º a 8.º e 10.º anos,winter,2026/2027,2027-02-08,2027-02-10,false,2026-12-19
+PT,Portugal,2027,PT-2,5.º a 8.º e 10.º anos,easter,2026/2027,2027-03-22,2027-04-02,false,2026-12-19
+PT,Portugal,2027,PT-2,5.º a 8.º e 10.º anos,summer,2026/2027,2027-06-12,2027-09-12,false,2026-12-19
+PT,Portugal,2027,PT-2,5.º a 8.º e 10.º anos,christmas,2027/2028,2027-12-20,2027-12-31,false,2026-12-19
+PT,Portugal,2027,PT-3,"9.º, 11.º e 12.º anos",winter,2026/2027,2027-02-08,2027-02-10,false,2026-12-19
+PT,Portugal,2027,PT-3,"9.º, 11.º e 12.º anos",easter,2026/2027,2027-03-22,2027-04-02,false,2026-12-19
+PT,Portugal,2027,PT-3,"9.º, 11.º e 12.º anos",summer,2026/2027,2027-06-05,2027-09-12,false,2026-12-19
+PT,Portugal,2027,PT-3,"9.º, 11.º e 12.º anos",christmas,2027/2028,2027-12-20,2027-12-31,false,2026-12-19
+PT,Portugal,2028,PT-1,Pré-escolar e 1.º ciclo,winter,2027/2028,2028-02-28,2028-03-01,false,2026-12-19
+PT,Portugal,2028,PT-1,Pré-escolar e 1.º ciclo,easter,2027/2028,2028-04-03,2028-04-17,false,2026-12-19
+PT,Portugal,2028,PT-2,5.º a 8.º e 10.º anos,winter,2027/2028,2028-02-28,2028-03-01,false,2026-12-19
+PT,Portugal,2028,PT-2,5.º a 8.º e 10.º anos,easter,2027/2028,2028-04-03,2028-04-17,false,2026-12-19
+PT,Portugal,2028,PT-3,"9.º, 11.º e 12.º anos",winter,2027/2028,2028-02-28,2028-03-01,false,2026-12-19
+PT,Portugal,2028,PT-3,"9.º, 11.º e 12.º anos",easter,2027/2028,2028-04-03,2028-04-17,false,2026-12-19
+NL,Netherlands,2027,NL-N,Regio Noord,winter,2026/2027,2027-02-20,2027-02-28,false,2026-12-17
+NL,Netherlands,2027,NL-N,Regio Noord,easter,2026/2027,2027-04-24,2027-05-02,false,2026-12-17
+NL,Netherlands,2027,NL-N,Regio Noord,summer,2026/2027,2027-07-10,2027-08-22,false,2026-12-17
+NL,Netherlands,2027,NL-N,Regio Noord,autumn,2027/2028,2027-10-16,2027-10-24,false,2026-12-17
+NL,Netherlands,2027,NL-N,Regio Noord,christmas,2027/2028,2027-12-25,2028-01-09,false,2026-12-17
+NL,Netherlands,2027,NL-M,Regio Midden,winter,2026/2027,2027-02-20,2027-02-28,false,2026-12-17
+NL,Netherlands,2027,NL-M,Regio Midden,easter,2026/2027,2027-04-24,2027-05-02,false,2026-12-17
+NL,Netherlands,2027,NL-M,Regio Midden,summer,2026/2027,2027-07-17,2027-08-29,false,2026-12-17
+NL,Netherlands,2027,NL-M,Regio Midden,autumn,2027/2028,2027-10-16,2027-10-24,false,2026-12-17
+NL,Netherlands,2027,NL-M,Regio Midden,christmas,2027/2028,2027-12-25,2028-01-09,false,2026-12-17
+NL,Netherlands,2027,NL-Z,Regio Zuid,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+NL,Netherlands,2027,NL-Z,Regio Zuid,easter,2026/2027,2027-04-24,2027-05-02,false,2026-12-17
+NL,Netherlands,2027,NL-Z,Regio Zuid,summer,2026/2027,2027-07-24,2027-09-05,false,2026-12-17
+NL,Netherlands,2027,NL-Z,Regio Zuid,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+NL,Netherlands,2027,NL-Z,Regio Zuid,christmas,2027/2028,2027-12-25,2028-01-09,false,2026-12-17
+NL,Netherlands,2028,NL-N,Regio Noord,winter,2027/2028,2028-02-19,2028-02-27,false,2026-12-17
+NL,Netherlands,2028,NL-N,Regio Noord,easter,2027/2028,2028-04-29,2028-05-07,false,2026-12-17
+NL,Netherlands,2028,NL-N,Regio Noord,summer,2027/2028,2028-07-15,2028-08-27,false,2026-12-17
+NL,Netherlands,2028,NL-N,Regio Noord,autumn,2028/2029,2028-10-14,2028-10-22,false,2026-12-17
+NL,Netherlands,2028,NL-N,Regio Noord,christmas,2028/2029,2028-12-23,2029-01-07,false,2026-12-17
+NL,Netherlands,2028,NL-M,Regio Midden,winter,2027/2028,2028-02-26,2028-03-05,false,2026-12-17
+NL,Netherlands,2028,NL-M,Regio Midden,easter,2027/2028,2028-04-29,2028-05-07,false,2026-12-17
+NL,Netherlands,2028,NL-M,Regio Midden,summer,2027/2028,2028-07-08,2028-08-20,false,2026-12-17
+NL,Netherlands,2028,NL-M,Regio Midden,autumn,2028/2029,2028-10-21,2028-10-29,false,2026-12-17
+NL,Netherlands,2028,NL-M,Regio Midden,christmas,2028/2029,2028-12-23,2029-01-07,false,2026-12-17
+NL,Netherlands,2028,NL-Z,Regio Zuid,winter,2027/2028,2028-02-26,2028-03-05,false,2026-12-17
+NL,Netherlands,2028,NL-Z,Regio Zuid,easter,2027/2028,2028-04-29,2028-05-07,false,2026-12-17
+NL,Netherlands,2028,NL-Z,Regio Zuid,summer,2027/2028,2028-07-22,2028-09-03,false,2026-12-17
+NL,Netherlands,2028,NL-Z,Regio Zuid,autumn,2028/2029,2028-10-21,2028-10-29,false,2026-12-17
+NL,Netherlands,2028,NL-Z,Regio Zuid,christmas,2028/2029,2028-12-23,2029-01-07,false,2026-12-17
+BE,Belgium,2027,BE-NL,Écoles néerlandophones,winter,2026/2027,2027-02-08,2027-02-14,false,2026-12-17
+BE,Belgium,2027,BE-NL,Écoles néerlandophones,easter,2026/2027,2027-03-29,2027-04-11,false,2026-12-17
+BE,Belgium,2027,BE-NL,Écoles néerlandophones,summer,2026/2027,2027-07-01,2027-08-31,false,2026-12-17
+BE,Belgium,2027,BE-NL,Écoles néerlandophones,autumn,2027/2028,2027-11-01,2027-11-07,false,2026-12-17
+BE,Belgium,2027,BE-NL,Écoles néerlandophones,christmas,2027/2028,2027-12-27,2028-01-09,false,2026-12-17
+BE,Belgium,2027,BE-FR,Écoles francophones,winter,2026/2027,2027-02-22,2027-03-07,false,2026-12-17
+BE,Belgium,2027,BE-FR,Écoles francophones,easter,2026/2027,2027-04-26,2027-05-09,false,2026-12-17
+BE,Belgium,2027,BE-FR,Écoles francophones,summer,2026/2027,2027-07-03,2027-08-29,false,2026-12-17
+BE,Belgium,2027,BE-FR,Écoles francophones,autumn,2027/2028,2027-10-25,2027-11-07,false,2026-12-17
+BE,Belgium,2027,BE-FR,Écoles francophones,christmas,2027/2028,2027-12-27,2028-01-09,false,2026-12-17
+BE,Belgium,2028,BE-NL,Écoles néerlandophones,winter,2027/2028,2028-02-28,2028-03-05,false,2026-12-17
+BE,Belgium,2028,BE-NL,Écoles néerlandophones,easter,2027/2028,2028-04-03,2028-04-17,false,2026-12-17
+BE,Belgium,2028,BE-NL,Écoles néerlandophones,summer,2027/2028,2028-07-01,2028-08-31,false,2026-12-17
+BE,Belgium,2028,BE-FR,Écoles francophones,winter,2027/2028,2028-02-28,2028-03-12,false,2026-12-17
+BE,Belgium,2028,BE-FR,Écoles francophones,easter,2027/2028,2028-05-01,2028-05-14,false,2026-12-17
+BE,Belgium,2028,BE-FR,Écoles francophones,summer,2027/2028,2028-07-08,2028-08-27,false,2026-12-17
+LU,Luxembourg,2027,LU,Luxembourg,winter,2026/2027,2027-02-06,2027-02-14,false,2026-12-17
+LU,Luxembourg,2027,LU,Luxembourg,easter,2026/2027,2027-03-27,2027-04-11,false,2026-12-17
+LU,Luxembourg,2027,LU,Luxembourg,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+LU,Luxembourg,2027,LU,Luxembourg,summer,2026/2027,2027-07-16,2027-09-14,false,2026-12-17
+LU,Luxembourg,2027,LU,Luxembourg,autumn,2027/2028,2027-10-30,2027-11-07,false,2026-12-17
+LU,Luxembourg,2027,LU,Luxembourg,christmas,2027/2028,2027-12-18,2028-01-02,false,2026-12-17
+LU,Luxembourg,2028,LU,Luxembourg,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+LU,Luxembourg,2028,LU,Luxembourg,easter,2027/2028,2028-04-01,2028-04-16,false,2026-12-17
+LU,Luxembourg,2028,LU,Luxembourg,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+LU,Luxembourg,2028,LU,Luxembourg,summer,2027/2028,2028-07-15,2028-09-14,false,2026-12-17
+LU,Luxembourg,2028,LU,Luxembourg,autumn,2028/2029,2028-10-28,2028-11-05,false,2026-12-17
+LU,Luxembourg,2028,LU,Luxembourg,christmas,2028/2029,2028-12-16,2028-12-31,false,2026-12-17
+CZ,Czechia,2026,CZ-P1,"Praha 1–5, Brno",midterm,2025/2026,2026-01-30,2026-01-30,false,2026-12-17
+CZ,Czechia,2026,CZ-P1,"Praha 1–5, Brno",winter,2025/2026,2026-02-16,2026-02-22,false,2026-12-17
+CZ,Czechia,2026,CZ-P1,"Praha 1–5, Brno",easter,2025/2026,2026-04-02,2026-04-02,false,2026-12-17
+CZ,Czechia,2026,CZ-P1,"Praha 1–5, Brno",summer,2025/2026,2026-07-01,2026-08-31,false,2026-12-17
+CZ,Czechia,2026,CZ-P1,"Praha 1–5, Brno",autumn,2026/2027,2026-10-29,2026-10-30,false,2026-12-17
+CZ,Czechia,2026,CZ-P1,"Praha 1–5, Brno",christmas,2026/2027,2026-12-23,2027-01-03,false,2026-12-17
+CZ,Czechia,2026,CZ-P6,"Praha 6–10, Karlovy Vary",midterm,2025/2026,2026-01-30,2026-01-30,false,2026-12-17
+CZ,Czechia,2026,CZ-P6,"Praha 6–10, Karlovy Vary",winter,2025/2026,2026-02-23,2026-03-01,false,2026-12-17
+CZ,Czechia,2026,CZ-P6,"Praha 6–10, Karlovy Vary",easter,2025/2026,2026-04-02,2026-04-02,false,2026-12-17
+CZ,Czechia,2026,CZ-P6,"Praha 6–10, Karlovy Vary",summer,2025/2026,2026-07-01,2026-08-31,false,2026-12-17
+CZ,Czechia,2026,CZ-P6,"Praha 6–10, Karlovy Vary",autumn,2026/2027,2026-10-29,2026-10-30,false,2026-12-17
+CZ,Czechia,2026,CZ-P6,"Praha 6–10, Karlovy Vary",christmas,2026/2027,2026-12-23,2027-01-03,false,2026-12-17
+CZ,Czechia,2026,CZ-PL,"Plzeň, Hradec Králové",midterm,2025/2026,2026-01-30,2026-01-30,false,2026-12-17
+CZ,Czechia,2026,CZ-PL,"Plzeň, Hradec Králové",winter,2025/2026,2026-03-02,2026-03-08,false,2026-12-17
+CZ,Czechia,2026,CZ-PL,"Plzeň, Hradec Králové",easter,2025/2026,2026-04-02,2026-04-02,false,2026-12-17
+CZ,Czechia,2026,CZ-PL,"Plzeň, Hradec Králové",summer,2025/2026,2026-07-01,2026-08-31,false,2026-12-17
+CZ,Czechia,2026,CZ-PL,"Plzeň, Hradec Králové",autumn,2026/2027,2026-10-29,2026-10-30,false,2026-12-17
+CZ,Czechia,2026,CZ-PL,"Plzeň, Hradec Králové",christmas,2026/2027,2026-12-23,2027-01-03,false,2026-12-17
+CZ,Czechia,2026,CZ-LI,"Liberec, Jihlava",midterm,2025/2026,2026-01-30,2026-01-30,false,2026-12-17
+CZ,Czechia,2026,CZ-LI,"Liberec, Jihlava",winter,2025/2026,2026-03-09,2026-03-15,false,2026-12-17
+CZ,Czechia,2026,CZ-LI,"Liberec, Jihlava",easter,2025/2026,2026-04-02,2026-04-02,false,2026-12-17
+CZ,Czechia,2026,CZ-LI,"Liberec, Jihlava",summer,2025/2026,2026-07-01,2026-08-31,false,2026-12-17
+CZ,Czechia,2026,CZ-LI,"Liberec, Jihlava",autumn,2026/2027,2026-10-29,2026-10-30,false,2026-12-17
+CZ,Czechia,2026,CZ-LI,"Liberec, Jihlava",christmas,2026/2027,2026-12-23,2027-01-03,false,2026-12-17
+CZ,Czechia,2026,CZ-OL,"Olomouc, Ústí nad Labem",midterm,2025/2026,2026-01-30,2026-01-30,false,2026-12-17
+CZ,Czechia,2026,CZ-OL,"Olomouc, Ústí nad Labem",winter,2025/2026,2026-02-02,2026-02-08,false,2026-12-17
+CZ,Czechia,2026,CZ-OL,"Olomouc, Ústí nad Labem",easter,2025/2026,2026-04-02,2026-04-02,false,2026-12-17
+CZ,Czechia,2026,CZ-OL,"Olomouc, Ústí nad Labem",summer,2025/2026,2026-07-01,2026-08-31,false,2026-12-17
+CZ,Czechia,2026,CZ-OL,"Olomouc, Ústí nad Labem",autumn,2026/2027,2026-10-29,2026-10-30,false,2026-12-17
+CZ,Czechia,2026,CZ-OL,"Olomouc, Ústí nad Labem",christmas,2026/2027,2026-12-23,2027-01-03,false,2026-12-17
+CZ,Czechia,2026,CZ-OS,"Ostrava, České Budějovice",midterm,2025/2026,2026-01-30,2026-01-30,false,2026-12-17
+CZ,Czechia,2026,CZ-OS,"Ostrava, České Budějovice",winter,2025/2026,2026-02-09,2026-02-15,false,2026-12-17
+CZ,Czechia,2026,CZ-OS,"Ostrava, České Budějovice",easter,2025/2026,2026-04-02,2026-04-02,false,2026-12-17
+CZ,Czechia,2026,CZ-OS,"Ostrava, České Budějovice",summer,2025/2026,2026-07-01,2026-08-31,false,2026-12-17
+CZ,Czechia,2026,CZ-OS,"Ostrava, České Budějovice",autumn,2026/2027,2026-10-29,2026-10-30,false,2026-12-17
+CZ,Czechia,2026,CZ-OS,"Ostrava, České Budějovice",christmas,2026/2027,2026-12-23,2027-01-03,false,2026-12-17
+CZ,Czechia,2027,CZ-P1,"Praha 1–5, Brno",midterm,2026/2027,2027-01-29,2027-01-29,false,2026-12-17
+CZ,Czechia,2027,CZ-P1,"Praha 1–5, Brno",winter,2026/2027,2027-02-22,2027-02-28,false,2026-12-17
+CZ,Czechia,2027,CZ-P1,"Praha 1–5, Brno",easter,2026/2027,2027-03-25,2027-03-25,false,2026-12-17
+CZ,Czechia,2027,CZ-P1,"Praha 1–5, Brno",summer,2026/2027,2027-07-01,2027-08-31,false,2026-12-17
+CZ,Czechia,2027,CZ-P1,"Praha 1–5, Brno",autumn,2027/2028,2027-10-27,2027-10-27,false,2026-12-17
+CZ,Czechia,2027,CZ-P1,"Praha 1–5, Brno",autumn,2027/2028,2027-10-29,2027-10-29,false,2026-12-17
+CZ,Czechia,2027,CZ-P1,"Praha 1–5, Brno",christmas,2027/2028,2027-12-23,2028-01-02,false,2026-12-17
+CZ,Czechia,2027,CZ-P6,"Praha 6–10, Karlovy Vary",midterm,2026/2027,2027-01-29,2027-01-29,false,2026-12-17
+CZ,Czechia,2027,CZ-P6,"Praha 6–10, Karlovy Vary",winter,2026/2027,2027-03-01,2027-03-07,false,2026-12-17
+CZ,Czechia,2027,CZ-P6,"Praha 6–10, Karlovy Vary",easter,2026/2027,2027-03-25,2027-03-25,false,2026-12-17
+CZ,Czechia,2027,CZ-P6,"Praha 6–10, Karlovy Vary",summer,2026/2027,2027-07-01,2027-08-31,false,2026-12-17
+CZ,Czechia,2027,CZ-P6,"Praha 6–10, Karlovy Vary",autumn,2027/2028,2027-10-27,2027-10-27,false,2026-12-17
+CZ,Czechia,2027,CZ-P6,"Praha 6–10, Karlovy Vary",autumn,2027/2028,2027-10-29,2027-10-29,false,2026-12-17
+CZ,Czechia,2027,CZ-P6,"Praha 6–10, Karlovy Vary",christmas,2027/2028,2027-12-23,2028-01-02,false,2026-12-17
+CZ,Czechia,2027,CZ-PL,"Plzeň, Hradec Králové",midterm,2026/2027,2027-01-29,2027-01-29,false,2026-12-17
+CZ,Czechia,2027,CZ-PL,"Plzeň, Hradec Králové",winter,2026/2027,2027-03-08,2027-03-14,false,2026-12-17
+CZ,Czechia,2027,CZ-PL,"Plzeň, Hradec Králové",easter,2026/2027,2027-03-25,2027-03-25,false,2026-12-17
+CZ,Czechia,2027,CZ-PL,"Plzeň, Hradec Králové",summer,2026/2027,2027-07-01,2027-08-31,false,2026-12-17
+CZ,Czechia,2027,CZ-PL,"Plzeň, Hradec Králové",autumn,2027/2028,2027-10-27,2027-10-27,false,2026-12-17
+CZ,Czechia,2027,CZ-PL,"Plzeň, Hradec Králové",autumn,2027/2028,2027-10-29,2027-10-29,false,2026-12-17
+CZ,Czechia,2027,CZ-PL,"Plzeň, Hradec Králové",christmas,2027/2028,2027-12-23,2028-01-02,false,2026-12-17
+CZ,Czechia,2027,CZ-LI,"Liberec, Jihlava",midterm,2026/2027,2027-01-29,2027-01-29,false,2026-12-17
+CZ,Czechia,2027,CZ-LI,"Liberec, Jihlava",winter,2026/2027,2027-02-01,2027-02-07,false,2026-12-17
+CZ,Czechia,2027,CZ-LI,"Liberec, Jihlava",easter,2026/2027,2027-03-25,2027-03-25,false,2026-12-17
+CZ,Czechia,2027,CZ-LI,"Liberec, Jihlava",summer,2026/2027,2027-07-01,2027-08-31,false,2026-12-17
+CZ,Czechia,2027,CZ-LI,"Liberec, Jihlava",autumn,2027/2028,2027-10-27,2027-10-27,false,2026-12-17
+CZ,Czechia,2027,CZ-LI,"Liberec, Jihlava",autumn,2027/2028,2027-10-29,2027-10-29,false,2026-12-17
+CZ,Czechia,2027,CZ-LI,"Liberec, Jihlava",christmas,2027/2028,2027-12-23,2028-01-02,false,2026-12-17
+CZ,Czechia,2027,CZ-OL,"Olomouc, Ústí nad Labem",midterm,2026/2027,2027-01-29,2027-01-29,false,2026-12-17
+CZ,Czechia,2027,CZ-OL,"Olomouc, Ústí nad Labem",winter,2026/2027,2027-02-08,2027-02-14,false,2026-12-17
+CZ,Czechia,2027,CZ-OL,"Olomouc, Ústí nad Labem",easter,2026/2027,2027-03-25,2027-03-25,false,2026-12-17
+CZ,Czechia,2027,CZ-OL,"Olomouc, Ústí nad Labem",summer,2026/2027,2027-07-01,2027-08-31,false,2026-12-17
+CZ,Czechia,2027,CZ-OL,"Olomouc, Ústí nad Labem",autumn,2027/2028,2027-10-27,2027-10-27,false,2026-12-17
+CZ,Czechia,2027,CZ-OL,"Olomouc, Ústí nad Labem",autumn,2027/2028,2027-10-29,2027-10-29,false,2026-12-17
+CZ,Czechia,2027,CZ-OL,"Olomouc, Ústí nad Labem",christmas,2027/2028,2027-12-23,2028-01-02,false,2026-12-17
+CZ,Czechia,2027,CZ-OS,"Ostrava, České Budějovice",midterm,2026/2027,2027-01-29,2027-01-29,false,2026-12-17
+CZ,Czechia,2027,CZ-OS,"Ostrava, České Budějovice",winter,2026/2027,2027-02-15,2027-02-21,false,2026-12-17
+CZ,Czechia,2027,CZ-OS,"Ostrava, České Budějovice",easter,2026/2027,2027-03-25,2027-03-25,false,2026-12-17
+CZ,Czechia,2027,CZ-OS,"Ostrava, České Budějovice",summer,2026/2027,2027-07-01,2027-08-31,false,2026-12-17
+CZ,Czechia,2027,CZ-OS,"Ostrava, České Budějovice",autumn,2027/2028,2027-10-27,2027-10-27,false,2026-12-17
+CZ,Czechia,2027,CZ-OS,"Ostrava, České Budějovice",autumn,2027/2028,2027-10-29,2027-10-29,false,2026-12-17
+CZ,Czechia,2027,CZ-OS,"Ostrava, České Budějovice",christmas,2027/2028,2027-12-23,2028-01-02,false,2026-12-17
+CZ,Czechia,2028,CZ-P1,"Praha 1–5, Brno",midterm,2027/2028,2028-02-04,2028-02-04,false,2026-12-17
+CZ,Czechia,2028,CZ-P1,"Praha 1–5, Brno",winter,2027/2028,2028-03-06,2028-03-12,false,2026-12-17
+CZ,Czechia,2028,CZ-P1,"Praha 1–5, Brno",easter,2027/2028,2028-04-13,2028-04-13,false,2026-12-17
+CZ,Czechia,2028,CZ-P1,"Praha 1–5, Brno",summer,2027/2028,2028-07-01,2028-09-03,false,2026-12-17
+CZ,Czechia,2028,CZ-P6,"Praha 6–10, Karlovy Vary",midterm,2027/2028,2028-02-04,2028-02-04,false,2026-12-17
+CZ,Czechia,2028,CZ-P6,"Praha 6–10, Karlovy Vary",winter,2027/2028,2028-03-13,2028-03-19,false,2026-12-17
+CZ,Czechia,2028,CZ-P6,"Praha 6–10, Karlovy Vary",easter,2027/2028,2028-04-13,2028-04-13,false,2026-12-17
+CZ,Czechia,2028,CZ-P6,"Praha 6–10, Karlovy Vary",summer,2027/2028,2028-07-01,2028-09-03,false,2026-12-17
+CZ,Czechia,2028,CZ-PL,"Plzeň, Hradec Králové",midterm,2027/2028,2028-02-04,2028-02-04,false,2026-12-17
+CZ,Czechia,2028,CZ-PL,"Plzeň, Hradec Králové",winter,2027/2028,2028-02-07,2028-02-13,false,2026-12-17
+CZ,Czechia,2028,CZ-PL,"Plzeň, Hradec Králové",easter,2027/2028,2028-04-13,2028-04-13,false,2026-12-17
+CZ,Czechia,2028,CZ-PL,"Plzeň, Hradec Králové",summer,2027/2028,2028-07-01,2028-09-03,false,2026-12-17
+CZ,Czechia,2028,CZ-LI,"Liberec, Jihlava",midterm,2027/2028,2028-02-04,2028-02-04,false,2026-12-17
+CZ,Czechia,2028,CZ-LI,"Liberec, Jihlava",winter,2027/2028,2028-02-14,2028-02-20,false,2026-12-17
+CZ,Czechia,2028,CZ-LI,"Liberec, Jihlava",easter,2027/2028,2028-04-13,2028-04-13,false,2026-12-17
+CZ,Czechia,2028,CZ-LI,"Liberec, Jihlava",summer,2027/2028,2028-07-01,2028-09-03,false,2026-12-17
+CZ,Czechia,2028,CZ-OL,"Olomouc, Ústí nad Labem",midterm,2027/2028,2028-02-04,2028-02-04,false,2026-12-17
+CZ,Czechia,2028,CZ-OL,"Olomouc, Ústí nad Labem",winter,2027/2028,2028-02-21,2028-02-27,false,2026-12-17
+CZ,Czechia,2028,CZ-OL,"Olomouc, Ústí nad Labem",easter,2027/2028,2028-04-13,2028-04-13,false,2026-12-17
+CZ,Czechia,2028,CZ-OL,"Olomouc, Ústí nad Labem",summer,2027/2028,2028-07-01,2028-09-03,false,2026-12-17
+CZ,Czechia,2028,CZ-OS,"Ostrava, České Budějovice",midterm,2027/2028,2028-02-04,2028-02-04,false,2026-12-17
+CZ,Czechia,2028,CZ-OS,"Ostrava, České Budějovice",winter,2027/2028,2028-02-28,2028-03-05,false,2026-12-17
+CZ,Czechia,2028,CZ-OS,"Ostrava, České Budějovice",easter,2027/2028,2028-04-13,2028-04-13,false,2026-12-17
+CZ,Czechia,2028,CZ-OS,"Ostrava, České Budějovice",summer,2027/2028,2028-07-01,2028-09-03,false,2026-12-17
+GB,United Kingdom,2027,GB-BKM,Buckinghamshire,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-BKM,Buckinghamshire,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-BKM,Buckinghamshire,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-BKM,Buckinghamshire,summer,2026/2027,2027-07-22,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-BKM,Buckinghamshire,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-BKM,Buckinghamshire,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-CON,Cornwall,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-CON,Cornwall,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-CON,Cornwall,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-CON,Cornwall,summer,2026/2027,2027-07-24,2027-09-01,false,2026-12-17
+GB,United Kingdom,2027,GB-CON,Cornwall,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-CON,Cornwall,christmas,2027/2028,2027-12-23,2028-01-05,false,2026-12-17
+GB,United Kingdom,2027,GB-ESS,Essex,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-ESS,Essex,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-ESS,Essex,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-ESS,Essex,summer,2026/2027,2027-07-22,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-ESS,Essex,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-ESS,Essex,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-GLS,Gloucestershire,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-GLS,Gloucestershire,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-GLS,Gloucestershire,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-GLS,Gloucestershire,summer,2026/2027,2027-07-22,2027-09-01,false,2026-12-17
+GB,United Kingdom,2027,GB-GLS,Gloucestershire,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-GLS,Gloucestershire,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-HRT,Hertfordshire,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-HRT,Hertfordshire,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-HRT,Hertfordshire,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-HRT,Hertfordshire,summer,2026/2027,2027-07-23,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-HRT,Hertfordshire,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-HRT,Hertfordshire,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-LDS,Leeds,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-LDS,Leeds,easter,2026/2027,2027-04-03,2027-04-18,false,2026-12-17
+GB,United Kingdom,2027,GB-LDS,Leeds,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-LDS,Leeds,summer,2026/2027,2027-07-23,2027-09-05,false,2026-12-17
+GB,United Kingdom,2027,GB-LDS,Leeds,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-LDS,Leeds,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-LIV,Liverpool,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-LIV,Liverpool,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-LIV,Liverpool,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-LIV,Liverpool,summer,2026/2027,2027-07-22,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-LIV,Liverpool,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-LIV,Liverpool,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-LND,London (two boroughs),winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-LND,London (two boroughs),easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-LND,London (two boroughs),pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-LND,London (two boroughs),summer,2026/2027,2027-07-23,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-LND,London (two boroughs),autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-LND,London (two boroughs),christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-NTY,North Tyneside,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-NTY,North Tyneside,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-NTY,North Tyneside,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-NTY,North Tyneside,summer,2026/2027,2027-07-22,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-NTY,North Tyneside,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-NTY,North Tyneside,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-PTE,Peterborough,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-PTE,Peterborough,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-PTE,Peterborough,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-PTE,Peterborough,summer,2026/2027,2027-07-22,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-PTE,Peterborough,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-PTE,Peterborough,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-SHF,Sheffield,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-SHF,Sheffield,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-SHF,Sheffield,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-SHF,Sheffield,summer,2026/2027,2027-07-22,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-SHF,Sheffield,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-SHF,Sheffield,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-SOM,Somerset,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-SOM,Somerset,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-SOM,Somerset,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-SOM,Somerset,summer,2026/2027,2027-07-24,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-SOM,Somerset,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-SOM,Somerset,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-SFK,Suffolk,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-SFK,Suffolk,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-SFK,Suffolk,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-SFK,Suffolk,summer,2026/2027,2027-07-22,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-SFK,Suffolk,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-SFK,Suffolk,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-SRY,Surrey,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-SRY,Surrey,easter,2026/2027,2027-03-26,2027-04-11,false,2026-12-17
+GB,United Kingdom,2027,GB-SRY,Surrey,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-SRY,Surrey,summer,2026/2027,2027-07-29,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-SRY,Surrey,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-SRY,Surrey,christmas,2027/2028,2027-12-22,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-YOR,York,winter,2026/2027,2027-02-06,2027-02-14,false,2026-12-17
+GB,United Kingdom,2027,GB-YOR,York,easter,2026/2027,2027-03-20,2027-04-04,false,2026-12-17
+GB,United Kingdom,2027,GB-YOR,York,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-YOR,York,summer,2026/2027,2027-07-27,2027-09-05,false,2026-12-17
+GB,United Kingdom,2027,GB-YOR,York,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-YOR,York,christmas,2027/2028,2027-12-18,2028-01-04,false,2026-12-17
+GB,United Kingdom,2027,GB-WLW,South and west Wales,winter,2026/2027,2027-02-06,2027-02-14,false,2026-12-17
+GB,United Kingdom,2027,GB-WLW,South and west Wales,easter,2026/2027,2027-03-20,2027-04-04,false,2026-12-17
+GB,United Kingdom,2027,GB-WLW,South and west Wales,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-WLW,South and west Wales,summer,2026/2027,2027-07-21,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-WLW,South and west Wales,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-WLW,South and west Wales,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-WLN,North Wales,winter,2026/2027,2027-02-06,2027-02-14,false,2026-12-17
+GB,United Kingdom,2027,GB-WLN,North Wales,easter,2026/2027,2027-03-20,2027-04-04,false,2026-12-17
+GB,United Kingdom,2027,GB-WLN,North Wales,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-WLN,North Wales,summer,2026/2027,2027-07-21,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-WLN,North Wales,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-WLN,North Wales,christmas,2027/2028,2027-12-23,2028-01-05,false,2026-12-17
+GB,United Kingdom,2027,GB-WLE,South-east Wales,winter,2026/2027,2027-02-06,2027-02-14,false,2026-12-17
+GB,United Kingdom,2027,GB-WLE,South-east Wales,easter,2026/2027,2027-03-20,2027-04-04,false,2026-12-17
+GB,United Kingdom,2027,GB-WLE,South-east Wales,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-WLE,South-east Wales,summer,2026/2027,2027-07-21,2027-09-01,false,2026-12-17
+GB,United Kingdom,2027,GB-WLE,South-east Wales,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-WLE,South-east Wales,christmas,2027/2028,2027-12-18,2028-01-03,false,2026-12-17
+GB,United Kingdom,2027,GB-POW,Powys,winter,2026/2027,2027-02-06,2027-02-14,false,2026-12-17
+GB,United Kingdom,2027,GB-POW,Powys,easter,2026/2027,2027-03-20,2027-04-04,false,2026-12-17
+GB,United Kingdom,2027,GB-POW,Powys,pentecost,2026/2027,2027-05-29,2027-06-06,false,2026-12-17
+GB,United Kingdom,2027,GB-POW,Powys,summer,2026/2027,2027-07-17,2027-08-31,false,2026-12-17
+GB,United Kingdom,2027,GB-POW,Powys,autumn,2027/2028,2027-10-23,2027-10-31,false,2026-12-17
+GB,United Kingdom,2027,GB-POW,Powys,christmas,2027/2028,2027-12-21,2028-01-05,false,2026-12-17
+GB,United Kingdom,2027,GB-EDH,Edinburgh,winter,2026/2027,2027-02-13,2027-02-21,false,2026-12-17
+GB,United Kingdom,2027,GB-EDH,Edinburgh,winter,2026/2027,2027-02-24,2027-02-24,true,2026-12-17
+GB,United Kingdom,2027,GB-EDH,Edinburgh,easter,2026/2027,2027-04-03,2027-04-19,false,2026-12-17
+GB,United Kingdom,2027,GB-EDH,Edinburgh,easter,2026/2027,2027-03-26,2027-03-29,true,2026-12-17
+GB,United Kingdom,2027,GB-EDH,Edinburgh,pentecost,2026/2027,2027-05-01,2027-05-04,false,2026-12-17
+GB,United Kingdom,2027,GB-EDH,Edinburgh,pentecost,2026/2027,2027-05-22,2027-05-25,false,2026-12-17
+GB,United Kingdom,2027,GB-EDH,Edinburgh,summer,2026/2027,2027-06-30,2027-08-17,false,2026-12-17
+GB,United Kingdom,2027,GB-EDH,Edinburgh,autumn,2027/2028,2027-10-16,2027-10-25,false,2026-12-17
+GB,United Kingdom,2027,GB-EDH,Edinburgh,autumn,2027/2028,2027-09-20,2027-09-20,true,2026-12-17
+GB,United Kingdom,2027,GB-EDH,Edinburgh,christmas,2027/2028,2027-12-21,2028-01-05,false,2026-12-17
+GB,United Kingdom,2027,GB-HLD,Highland,winter,2026/2027,2027-02-13,2027-02-17,false,2026-12-17
+GB,United Kingdom,2027,GB-HLD,Highland,easter,2026/2027,2027-03-26,2027-04-13,false,2026-12-17
+GB,United Kingdom,2027,GB-HLD,Highland,pentecost,2026/2027,2027-05-01,2027-05-03,false,2026-12-17
+GB,United Kingdom,2027,GB-HLD,Highland,pentecost,2026/2027,2027-05-06,2027-05-06,true,2026-12-17
+GB,United Kingdom,2027,GB-HLD,Highland,summer,2026/2027,2027-07-02,2027-08-17,false,2026-12-17
+GB,United Kingdom,2027,GB-HLD,Highland,autumn,2027/2028,2027-10-09,2027-10-24,false,2026-12-17
+GB,United Kingdom,2027,GB-HLD,Highland,autumn,2027/2028,2027-09-13,2027-09-13,true,2026-12-17
+GB,United Kingdom,2027,GB-HLD,Highland,christmas,2027/2028,2027-12-22,2028-01-04,false,2026-12-17
+GB,United Kingdom,2027,GB-NLK,North Lanarkshire,winter,2026/2027,2027-02-13,2027-02-17,false,2026-12-17
+GB,United Kingdom,2027,GB-NLK,North Lanarkshire,easter,2026/2027,2027-04-03,2027-04-18,false,2026-12-17
+GB,United Kingdom,2027,GB-NLK,North Lanarkshire,easter,2026/2027,2027-03-26,2027-03-29,true,2026-12-17
+GB,United Kingdom,2027,GB-NLK,North Lanarkshire,pentecost,2026/2027,2027-05-01,2027-05-03,false,2026-12-17
+GB,United Kingdom,2027,GB-NLK,North Lanarkshire,pentecost,2026/2027,2027-05-06,2027-05-06,true,2026-12-17
+GB,United Kingdom,2027,GB-NLK,North Lanarkshire,pentecost,2026/2027,2027-05-27,2027-06-01,false,2026-12-17
+GB,United Kingdom,2027,GB-NLK,North Lanarkshire,summer,2026/2027,2027-06-26,2027-08-15,false,2026-12-17
+GB,United Kingdom,2027,GB-NLK,North Lanarkshire,autumn,2027/2028,2027-10-09,2027-10-17,false,2026-12-17
+GB,United Kingdom,2027,GB-NLK,North Lanarkshire,autumn,2027/2028,2027-09-24,2027-09-27,true,2026-12-17
+GB,United Kingdom,2027,GB-NLK,North Lanarkshire,autumn,2027/2028,2027-11-15,2027-11-15,true,2026-12-17
+GB,United Kingdom,2027,GB-NLK,North Lanarkshire,christmas,2027/2028,2027-12-18,2028-01-04,false,2026-12-17
+GB,United Kingdom,2027,GB-SLK,South Lanarkshire,winter,2026/2027,2027-02-12,2027-02-17,false,2026-12-17
+GB,United Kingdom,2027,GB-SLK,South Lanarkshire,easter,2026/2027,2027-04-03,2027-04-18,false,2026-12-17
+GB,United Kingdom,2027,GB-SLK,South Lanarkshire,easter,2026/2027,2027-03-26,2027-03-29,true,2026-12-17
+GB,United Kingdom,2027,GB-SLK,South Lanarkshire,pentecost,2026/2027,2027-05-01,2027-05-03,false,2026-12-17
+GB,United Kingdom,2027,GB-SLK,South Lanarkshire,pentecost,2026/2027,2027-05-06,2027-05-07,true,2026-12-17
+GB,United Kingdom,2027,GB-SLK,South Lanarkshire,pentecost,2026/2027,2027-05-28,2027-05-31,false,2026-12-17
+GB,United Kingdom,2027,GB-SLK,South Lanarkshire,summer,2026/2027,2027-06-26,2027-08-16,false,2026-12-17
+GB,United Kingdom,2027,GB-SLK,South Lanarkshire,autumn,2027/2028,2027-10-09,2027-10-17,false,2026-12-17
+GB,United Kingdom,2027,GB-SLK,South Lanarkshire,autumn,2027/2028,2027-09-24,2027-09-27,true,2026-12-17
+GB,United Kingdom,2027,GB-SLK,South Lanarkshire,autumn,2027/2028,2027-11-08,2027-11-08,true,2026-12-17
+GB,United Kingdom,2027,GB-SLK,South Lanarkshire,christmas,2027/2028,2027-12-22,2028-01-04,false,2026-12-17
+GB,United Kingdom,2027,GB-NIR,Northern Ireland,winter,2026/2027,2027-02-11,2027-02-14,false,2026-12-17
+GB,United Kingdom,2027,GB-NIR,Northern Ireland,winter,2026/2027,2027-01-25,2027-01-25,true,2026-12-17
+GB,United Kingdom,2027,GB-NIR,Northern Ireland,easter,2026/2027,2027-03-25,2027-04-04,false,2026-12-17
+GB,United Kingdom,2027,GB-NIR,Northern Ireland,pentecost,2026/2027,2027-05-01,2027-05-04,false,2026-12-17
+GB,United Kingdom,2027,GB-NIR,Northern Ireland,pentecost,2026/2027,2027-05-29,2027-05-31,false,2026-12-17
+GB,United Kingdom,2027,GB-NIR,Northern Ireland,summer,2026/2027,2027-07-01,2027-08-31,false,2026-12-17
+GB,United Kingdom,2028,GB-BKM,Buckinghamshire,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-BKM,Buckinghamshire,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-BKM,Buckinghamshire,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-CON,Cornwall,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-CON,Cornwall,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-CON,Cornwall,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-ESS,Essex,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-ESS,Essex,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-ESS,Essex,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-GLS,Gloucestershire,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-GLS,Gloucestershire,easter,2027/2028,2028-04-08,2028-04-23,false,2026-12-17
+GB,United Kingdom,2028,GB-GLS,Gloucestershire,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-HRT,Hertfordshire,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-HRT,Hertfordshire,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-HRT,Hertfordshire,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-LDS,Leeds,winter,2027/2028,2028-02-19,2028-02-27,false,2026-12-17
+GB,United Kingdom,2028,GB-LDS,Leeds,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-LDS,Leeds,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-LIV,Liverpool,winter,2027/2028,2028-02-19,2028-02-27,false,2026-12-17
+GB,United Kingdom,2028,GB-LIV,Liverpool,easter,2027/2028,2028-04-08,2028-04-23,false,2026-12-17
+GB,United Kingdom,2028,GB-LIV,Liverpool,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-LND,London (two boroughs),winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-LND,London (two boroughs),easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-LND,London (two boroughs),pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-NTY,North Tyneside,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-NTY,North Tyneside,easter,2027/2028,2028-04-08,2028-04-23,false,2026-12-17
+GB,United Kingdom,2028,GB-NTY,North Tyneside,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-PTE,Peterborough,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-PTE,Peterborough,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-PTE,Peterborough,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-SHF,Sheffield,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-SHF,Sheffield,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-SHF,Sheffield,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-SOM,Somerset,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-SOM,Somerset,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-SOM,Somerset,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-SFK,Suffolk,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-SFK,Suffolk,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-SFK,Suffolk,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-SRY,Surrey,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-SRY,Surrey,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-SRY,Surrey,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-YOR,York,winter,2027/2028,2028-02-19,2028-02-27,false,2026-12-17
+GB,United Kingdom,2028,GB-YOR,York,easter,2027/2028,2028-04-08,2028-04-23,false,2026-12-17
+GB,United Kingdom,2028,GB-YOR,York,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-WLW,South and west Wales,winter,2027/2028,2028-02-19,2028-02-27,false,2026-12-17
+GB,United Kingdom,2028,GB-WLW,South and west Wales,easter,2027/2028,2028-04-08,2028-04-23,false,2026-12-17
+GB,United Kingdom,2028,GB-WLW,South and west Wales,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-WLN,North Wales,winter,2027/2028,2028-02-19,2028-02-27,false,2026-12-17
+GB,United Kingdom,2028,GB-WLN,North Wales,easter,2027/2028,2028-04-08,2028-04-23,false,2026-12-17
+GB,United Kingdom,2028,GB-WLN,North Wales,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-WLE,South-east Wales,winter,2027/2028,2028-02-19,2028-02-27,false,2026-12-17
+GB,United Kingdom,2028,GB-WLE,South-east Wales,easter,2027/2028,2028-04-08,2028-04-23,false,2026-12-17
+GB,United Kingdom,2028,GB-WLE,South-east Wales,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-POW,Powys,winter,2027/2028,2028-02-19,2028-02-27,false,2026-12-17
+GB,United Kingdom,2028,GB-POW,Powys,easter,2027/2028,2028-04-08,2028-04-23,false,2026-12-17
+GB,United Kingdom,2028,GB-POW,Powys,pentecost,2027/2028,2028-05-27,2028-06-04,false,2026-12-17
+GB,United Kingdom,2028,GB-EDH,Edinburgh,winter,2027/2028,2028-02-12,2028-02-20,false,2026-12-17
+GB,United Kingdom,2028,GB-EDH,Edinburgh,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-EDH,Edinburgh,pentecost,2027/2028,2028-04-29,2028-05-02,false,2026-12-17
+GB,United Kingdom,2028,GB-EDH,Edinburgh,pentecost,2027/2028,2028-05-20,2028-05-22,false,2026-12-17
+GB,United Kingdom,2028,GB-HLD,Highland,winter,2027/2028,2028-02-12,2028-02-16,false,2026-12-17
+GB,United Kingdom,2028,GB-HLD,Highland,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-HLD,Highland,pentecost,2027/2028,2028-04-29,2028-05-01,false,2026-12-17
+GB,United Kingdom,2028,GB-HLD,Highland,pentecost,2027/2028,2028-06-05,2028-06-05,true,2026-12-17
+GB,United Kingdom,2028,GB-NLK,North Lanarkshire,winter,2027/2028,2028-02-12,2028-02-16,false,2026-12-17
+GB,United Kingdom,2028,GB-NLK,North Lanarkshire,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-NLK,North Lanarkshire,pentecost,2027/2028,2028-04-29,2028-05-02,false,2026-12-17
+GB,United Kingdom,2028,GB-NLK,North Lanarkshire,pentecost,2027/2028,2028-05-26,2028-05-29,false,2026-12-17
+GB,United Kingdom,2028,GB-SLK,South Lanarkshire,winter,2027/2028,2028-02-12,2028-02-16,false,2026-12-17
+GB,United Kingdom,2028,GB-SLK,South Lanarkshire,easter,2027/2028,2028-04-01,2028-04-17,false,2026-12-17
+GB,United Kingdom,2028,GB-SLK,South Lanarkshire,pentecost,2027/2028,2028-04-29,2028-05-01,false,2026-12-17
+GB,United Kingdom,2028,GB-SLK,South Lanarkshire,pentecost,2027/2028,2028-05-25,2028-05-29,false,2026-12-17
+CL,Chile,2026,CL-AP,Arica y Parinacota,winter,2026,2026-07-13,2026-07-24,false,2026-12-19
+CL,Chile,2026,CL-TA,Tarapacá,winter,2026,2026-07-13,2026-07-24,false,2026-12-19
+CL,Chile,2026,CL-AN,Antofagasta,winter,2026,2026-07-06,2026-07-17,false,2026-12-19
+CL,Chile,2026,CL-AT,Atacama,winter,2026,2026-06-22,2026-07-03,false,2026-12-19
+CL,Chile,2026,CL-CO,Coquimbo,winter,2026,2026-06-22,2026-07-03,false,2026-12-19
+CL,Chile,2026,CL-VS,Valparaíso,winter,2026,2026-06-22,2026-07-03,false,2026-12-19
+CL,Chile,2026,CL-RM,Metropolitana,winter,2026,2026-06-22,2026-07-03,false,2026-12-19
+CL,Chile,2026,CL-LI,O'Higgins,winter,2026,2026-06-22,2026-07-03,false,2026-12-19
+CL,Chile,2026,CL-ML,Maule,winter,2026,2026-06-22,2026-07-03,false,2026-12-19
+CL,Chile,2026,CL-NB,Ñuble,winter,2026,2026-06-22,2026-07-03,false,2026-12-19
+CL,Chile,2026,CL-BI,Biobío,winter,2026,2026-06-22,2026-07-03,false,2026-12-19
+CL,Chile,2026,CL-AR,La Araucanía,winter,2026,2026-06-22,2026-07-03,false,2026-12-19
+CL,Chile,2026,CL-LR,Los Ríos,winter,2026,2026-06-22,2026-07-03,false,2026-12-19
+CL,Chile,2026,CL-LL,Los Lagos,winter,2026,2026-07-06,2026-07-17,false,2026-12-19
+CL,Chile,2026,CL-AI,Aysén,winter,2026,2026-06-29,2026-07-17,false,2026-12-19
+CL,Chile,2026,CL-MA,Magallanes,winter,2026,2026-06-29,2026-07-17,false,2026-12-19
+CL,Chile,2027,CL-AP,Arica y Parinacota,winter,2027,2027-07-12,2027-07-23,false,2026-12-19
+CL,Chile,2027,CL-AP,Arica y Parinacota,winter,2027,2027-07-26,2027-07-27,true,2026-12-19
+CL,Chile,2027,CL-TA,Tarapacá,winter,2027,2027-07-12,2027-07-23,false,2026-12-19
+CL,Chile,2027,CL-TA,Tarapacá,winter,2027,2027-07-26,2027-07-27,true,2026-12-19
+CL,Chile,2027,CL-AN,Antofagasta,winter,2027,2027-07-05,2027-07-16,false,2026-12-19
+CL,Chile,2027,CL-AN,Antofagasta,winter,2027,2027-07-19,2027-07-20,true,2026-12-19
+CL,Chile,2027,CL-AT,Atacama,winter,2027,2027-07-05,2027-07-16,false,2026-12-19
+CL,Chile,2027,CL-AT,Atacama,winter,2027,2027-07-19,2027-07-20,true,2026-12-19
+CL,Chile,2027,CL-CO,Coquimbo,winter,2027,2027-07-05,2027-07-16,false,2026-12-19
+CL,Chile,2027,CL-CO,Coquimbo,winter,2027,2027-07-19,2027-07-20,true,2026-12-19
+CL,Chile,2027,CL-VS,Valparaíso,winter,2027,2027-07-05,2027-07-16,false,2026-12-19
+CL,Chile,2027,CL-VS,Valparaíso,winter,2027,2027-07-19,2027-07-20,true,2026-12-19
+CL,Chile,2027,CL-RM,Metropolitana,winter,2027,2027-07-05,2027-07-16,false,2026-12-19
+CL,Chile,2027,CL-RM,Metropolitana,winter,2027,2027-07-19,2027-07-20,true,2026-12-19
+CL,Chile,2027,CL-LI,O'Higgins,winter,2027,2027-07-05,2027-07-16,false,2026-12-19
+CL,Chile,2027,CL-LI,O'Higgins,winter,2027,2027-07-19,2027-07-20,true,2026-12-19
+CL,Chile,2027,CL-ML,Maule,winter,2027,2027-07-05,2027-07-16,false,2026-12-19
+CL,Chile,2027,CL-ML,Maule,winter,2027,2027-07-19,2027-07-20,true,2026-12-19
+CL,Chile,2027,CL-NB,Ñuble,winter,2027,2027-07-05,2027-07-16,false,2026-12-19
+CL,Chile,2027,CL-NB,Ñuble,winter,2027,2027-07-19,2027-07-20,true,2026-12-19
+CL,Chile,2027,CL-BI,Biobío,winter,2027,2027-07-05,2027-07-16,false,2026-12-19
+CL,Chile,2027,CL-BI,Biobío,winter,2027,2027-07-19,2027-07-20,true,2026-12-19
+CL,Chile,2027,CL-AR,La Araucanía,winter,2027,2027-07-12,2027-07-30,false,2026-12-19
+CL,Chile,2027,CL-AR,La Araucanía,winter,2027,2027-08-02,2027-08-03,true,2026-12-19
+CL,Chile,2027,CL-LR,Los Ríos,winter,2027,2027-07-05,2027-07-16,false,2026-12-19
+CL,Chile,2027,CL-LR,Los Ríos,winter,2027,2027-07-19,2027-07-20,true,2026-12-19
+CL,Chile,2027,CL-LL,Los Lagos,winter,2027,2027-07-05,2027-07-16,false,2026-12-19
+CL,Chile,2027,CL-LL,Los Lagos,winter,2027,2027-07-19,2027-07-20,true,2026-12-19
+CL,Chile,2027,CL-AI,Aysén,winter,2027,2027-07-05,2027-07-23,false,2026-12-19
+CL,Chile,2027,CL-AI,Aysén,winter,2027,2027-07-26,2027-07-27,true,2026-12-19
+CL,Chile,2027,CL-MA,Magallanes,winter,2027,2027-07-05,2027-07-23,false,2026-12-19
+CL,Chile,2027,CL-MA,Magallanes,winter,2027,2027-07-26,2027-07-27,true,2026-12-19
+ZA,South Africa,2026,ZA,South Africa,autumn,2026,2026-03-28,2026-04-07,false,2026-12-19
+ZA,South Africa,2026,ZA,South Africa,winter,2026,2026-06-27,2026-07-20,false,2026-12-19
+ZA,South Africa,2026,ZA,South Africa,easter,2026,2026-09-24,2026-10-05,false,2026-12-19
+ZA,South Africa,2026,ZA,South Africa,summer,2026,2026-12-10,2027-01-12,false,2026-12-19
+ZA,South Africa,2026,ZA,South Africa,midterm,2026,2026-06-15,2026-06-15,true,2026-12-19
+ZA,South Africa,2027,ZA,South Africa,autumn,2027,2027-03-20,2027-04-05,false,2026-12-19
+ZA,South Africa,2027,ZA,South Africa,winter,2027,2027-06-26,2027-07-19,false,2026-12-19
+ZA,South Africa,2027,ZA,South Africa,easter,2027,2027-09-23,2027-10-04,false,2026-12-19
+ZA,South Africa,2027,ZA,South Africa,midterm,2027,2027-04-26,2027-04-26,true,2026-12-19
+SG,Singapore,2026,SG,Singapore,easter,2026,2026-03-14,2026-03-22,false,2026-12-24
+SG,Singapore,2026,SG,Singapore,summer,2026,2026-05-30,2026-06-28,false,2026-12-24
+SG,Singapore,2026,SG,Singapore,autumn,2026,2026-09-05,2026-09-13,false,2026-12-24
+SG,Singapore,2026,SG,Singapore,christmas,2026,2026-11-21,2026-12-31,false,2026-12-24
+SG,Singapore,2026,SG,Singapore,midterm,2026,2026-03-23,2026-03-23,true,2026-12-24
+SG,Singapore,2026,SG,Singapore,midterm,2026,2026-07-06,2026-07-06,true,2026-12-24
+SG,Singapore,2026,SG,Singapore,midterm,2026,2026-09-04,2026-09-04,true,2026-12-24
+SG,Singapore,2026,SG,Singapore,midterm,2026,2026-10-02,2026-10-02,true,2026-12-24
+SG,Singapore,2027,SG,Singapore,easter,2027,2027-03-13,2027-03-21,false,2026-12-24
+SG,Singapore,2027,SG,Singapore,summer,2027,2027-05-29,2027-06-27,false,2026-12-24
+SG,Singapore,2027,SG,Singapore,autumn,2027,2027-09-04,2027-09-12,false,2026-12-24
+SG,Singapore,2027,SG,Singapore,christmas,2027,2027-11-20,2027-12-31,false,2026-12-24
+SG,Singapore,2027,SG,Singapore,midterm,2027,2027-07-05,2027-07-05,true,2026-12-24
+SG,Singapore,2027,SG,Singapore,midterm,2027,2027-08-10,2027-08-10,true,2026-12-24
+SG,Singapore,2027,SG,Singapore,midterm,2027,2027-09-03,2027-09-03,true,2026-12-24
+SG,Singapore,2027,SG,Singapore,midterm,2027,2027-10-08,2027-10-08,true,2026-12-24
+MY,Malaysia,2026,MY-B,Group B,easter,2026,2026-03-21,2026-03-29,false,2026-12-24
+MY,Malaysia,2026,MY-B,Group B,summer,2026,2026-05-23,2026-06-07,false,2026-12-24
+MY,Malaysia,2026,MY-B,Group B,autumn,2026,2026-08-29,2026-09-06,false,2026-12-24
+MY,Malaysia,2026,MY-B,Group B,christmas,2026,2026-12-05,2026-12-31,false,2026-12-24
+MY,Malaysia,2026,MY-B,Group B,midterm,2026,2026-02-16,2026-02-16,true,2026-12-24
+MY,Malaysia,2026,MY-B,Group B,midterm,2026,2026-02-19,2026-02-20,true,2026-12-24
+MY,Malaysia,2026,MY-B,Group B,midterm,2026,2026-03-19,2026-03-20,true,2026-12-24
+MY,Malaysia,2026,MY-B,Group B,midterm,2026,2026-11-10,2026-11-10,true,2026-12-24
+MY,Malaysia,2026,MY-B2,Sarawak,easter,2026,2026-03-21,2026-03-29,false,2026-12-24
+MY,Malaysia,2026,MY-B2,Sarawak,summer,2026,2026-05-23,2026-06-07,false,2026-12-24
+MY,Malaysia,2026,MY-B2,Sarawak,autumn,2026,2026-08-29,2026-09-06,false,2026-12-24
+MY,Malaysia,2026,MY-B2,Sarawak,christmas,2026,2026-12-05,2026-12-31,false,2026-12-24
+MY,Malaysia,2026,MY-B2,Sarawak,midterm,2026,2026-02-16,2026-02-16,true,2026-12-24
+MY,Malaysia,2026,MY-B2,Sarawak,midterm,2026,2026-02-19,2026-02-20,true,2026-12-24
+MY,Malaysia,2026,MY-B2,Sarawak,midterm,2026,2026-03-19,2026-03-20,true,2026-12-24
+MY,Malaysia,2026,MY-B2,Sarawak,midterm,2026,2026-11-09,2026-11-09,true,2026-12-24
+MY,Malaysia,2026,MY-A,Kedah,easter,2026,2026-03-20,2026-03-28,false,2026-12-24
+MY,Malaysia,2026,MY-A,Kedah,summer,2026,2026-05-22,2026-06-06,false,2026-12-24
+MY,Malaysia,2026,MY-A,Kedah,autumn,2026,2026-08-28,2026-09-05,false,2026-12-24
+MY,Malaysia,2026,MY-A,Kedah,christmas,2026,2026-12-04,2026-12-31,false,2026-12-24
+MY,Malaysia,2026,MY-A,Kedah,midterm,2026,2026-02-15,2026-02-16,true,2026-12-24
+MY,Malaysia,2026,MY-A,Kedah,midterm,2026,2026-02-19,2026-02-19,true,2026-12-24
+MY,Malaysia,2026,MY-A,Kedah,midterm,2026,2026-03-19,2026-03-19,true,2026-12-24
+MY,Malaysia,2026,MY-A,Kedah,midterm,2026,2026-11-09,2026-11-09,true,2026-12-24
+MY,Malaysia,2026,MY-A2,Kelantan and Terengganu,easter,2026,2026-03-20,2026-03-28,false,2026-12-24
+MY,Malaysia,2026,MY-A2,Kelantan and Terengganu,summer,2026,2026-05-22,2026-06-06,false,2026-12-24
+MY,Malaysia,2026,MY-A2,Kelantan and Terengganu,autumn,2026,2026-08-28,2026-09-05,false,2026-12-24
+MY,Malaysia,2026,MY-A2,Kelantan and Terengganu,christmas,2026,2026-12-04,2026-12-31,false,2026-12-24
+MY,Malaysia,2026,MY-A2,Kelantan and Terengganu,midterm,2026,2026-02-15,2026-02-16,true,2026-12-24
+MY,Malaysia,2026,MY-A2,Kelantan and Terengganu,midterm,2026,2026-02-19,2026-02-19,true,2026-12-24
+MY,Malaysia,2026,MY-A2,Kelantan and Terengganu,midterm,2026,2026-03-19,2026-03-19,true,2026-12-24
+MY,Malaysia,2026,MY-A2,Kelantan and Terengganu,midterm,2026,2026-11-09,2026-11-09,true,2026-12-24
+MY,Malaysia,2027,MY-B,Group B,easter,2027,2027-03-06,2027-03-14,false,2026-12-24
+MY,Malaysia,2027,MY-B,Group B,summer,2027,2027-05-22,2027-06-06,false,2026-12-24
+MY,Malaysia,2027,MY-B,Group B,autumn,2027,2027-08-28,2027-09-05,false,2026-12-24
+MY,Malaysia,2027,MY-B,Group B,christmas,2027,2027-12-04,2027-12-31,false,2026-12-24
+MY,Malaysia,2027,MY-B,Group B,midterm,2027,2027-02-05,2027-02-05,true,2026-12-24
+MY,Malaysia,2027,MY-B,Group B,midterm,2027,2027-02-09,2027-02-12,true,2026-12-24
+MY,Malaysia,2027,MY-B,Group B,midterm,2027,2027-05-18,2027-05-19,true,2026-12-24
+MY,Malaysia,2027,MY-B,Group B,midterm,2027,2027-05-21,2027-05-21,true,2026-12-24
+MY,Malaysia,2027,MY-B,Group B,midterm,2027,2027-10-27,2027-10-27,true,2026-12-24
+MY,Malaysia,2027,MY-B,Group B,midterm,2027,2027-10-29,2027-10-29,true,2026-12-24
+MY,Malaysia,2027,MY-B2,Sarawak,easter,2027,2027-03-06,2027-03-14,false,2026-12-24
+MY,Malaysia,2027,MY-B2,Sarawak,summer,2027,2027-05-22,2027-06-06,false,2026-12-24
+MY,Malaysia,2027,MY-B2,Sarawak,autumn,2027,2027-08-28,2027-09-05,false,2026-12-24
+MY,Malaysia,2027,MY-B2,Sarawak,christmas,2027,2027-12-04,2027-12-31,false,2026-12-24
+MY,Malaysia,2027,MY-B2,Sarawak,midterm,2027,2027-02-05,2027-02-05,true,2026-12-24
+MY,Malaysia,2027,MY-B2,Sarawak,midterm,2027,2027-02-09,2027-02-12,true,2026-12-24
+MY,Malaysia,2027,MY-B2,Sarawak,midterm,2027,2027-05-18,2027-05-19,true,2026-12-24
+MY,Malaysia,2027,MY-B2,Sarawak,midterm,2027,2027-05-21,2027-05-21,true,2026-12-24
+MY,Malaysia,2027,MY-B2,Sarawak,midterm,2027,2027-10-28,2027-10-28,true,2026-12-24
+MY,Malaysia,2027,MY-A,Kedah,easter,2027,2027-03-05,2027-03-13,false,2026-12-24
+MY,Malaysia,2027,MY-A,Kedah,summer,2027,2027-05-21,2027-06-05,false,2026-12-24
+MY,Malaysia,2027,MY-A,Kedah,autumn,2027,2027-08-27,2027-09-04,false,2026-12-24
+MY,Malaysia,2027,MY-A,Kedah,christmas,2027,2027-12-03,2027-12-31,false,2026-12-24
+MY,Malaysia,2027,MY-A,Kedah,midterm,2027,2027-02-09,2027-02-11,true,2026-12-24
+MY,Malaysia,2027,MY-A,Kedah,midterm,2027,2027-03-14,2027-03-14,true,2026-12-24
+MY,Malaysia,2027,MY-A,Kedah,midterm,2027,2027-05-16,2027-05-16,true,2026-12-24
+MY,Malaysia,2027,MY-A,Kedah,midterm,2027,2027-05-18,2027-05-19,true,2026-12-24
+MY,Malaysia,2027,MY-A,Kedah,midterm,2027,2027-10-27,2027-10-27,true,2026-12-24
+MY,Malaysia,2027,MY-A2,Kelantan and Terengganu,easter,2027,2027-03-05,2027-03-13,false,2026-12-24
+MY,Malaysia,2027,MY-A2,Kelantan and Terengganu,summer,2027,2027-05-21,2027-06-05,false,2026-12-24
+MY,Malaysia,2027,MY-A2,Kelantan and Terengganu,autumn,2027,2027-08-27,2027-09-04,false,2026-12-24
+MY,Malaysia,2027,MY-A2,Kelantan and Terengganu,christmas,2027,2027-12-03,2027-12-31,false,2026-12-24
+MY,Malaysia,2027,MY-A2,Kelantan and Terengganu,midterm,2027,2027-02-08,2027-02-11,true,2026-12-24
+MY,Malaysia,2027,MY-A2,Kelantan and Terengganu,midterm,2027,2027-03-14,2027-03-14,true,2026-12-24
+MY,Malaysia,2027,MY-A2,Kelantan and Terengganu,midterm,2027,2027-05-16,2027-05-16,true,2026-12-24
+MY,Malaysia,2027,MY-A2,Kelantan and Terengganu,midterm,2027,2027-05-19,2027-05-19,true,2026-12-24
+MY,Malaysia,2027,MY-A2,Kelantan and Terengganu,midterm,2027,2027-10-27,2027-10-27,true,2026-12-24
+AU,Australia,2027,AU-NSW,New South Wales,autumn,2027,2027-04-10,2027-04-28,false,2026-12-17
+AU,Australia,2027,AU-NSW,New South Wales,winter,2027,2027-07-03,2027-07-19,false,2026-12-17
+AU,Australia,2027,AU-NSW,New South Wales,easter,2027,2027-09-25,2027-10-10,false,2026-12-17
+AU,Australia,2027,AU-NSW,New South Wales,summer,2027,2027-12-18,2028-01-28,false,2026-12-17
+AU,Australia,2027,AU-VIC,Victoria,autumn,2027,2027-03-26,2027-04-11,false,2026-12-17
+AU,Australia,2027,AU-VIC,Victoria,winter,2027,2027-06-26,2027-07-11,false,2026-12-17
+AU,Australia,2027,AU-VIC,Victoria,easter,2027,2027-09-18,2027-10-03,false,2026-12-17
+AU,Australia,2027,AU-VIC,Victoria,summer,2027,2027-12-18,2028-01-27,false,2026-12-17
+AU,Australia,2027,AU-QLD,Queensland,autumn,2027,2027-03-26,2027-04-11,false,2026-12-17
+AU,Australia,2027,AU-QLD,Queensland,winter,2027,2027-06-26,2027-07-11,false,2026-12-17
+AU,Australia,2027,AU-QLD,Queensland,easter,2027,2027-09-18,2027-10-04,false,2026-12-17
+AU,Australia,2027,AU-QLD,Queensland,summer,2027,2027-12-11,2028-01-23,false,2026-12-17
+AU,Australia,2027,AU-WA,Western Australia,autumn,2027,2027-04-10,2027-04-26,false,2026-12-17
+AU,Australia,2027,AU-WA,Western Australia,winter,2027,2027-07-03,2027-07-18,false,2026-12-17
+AU,Australia,2027,AU-WA,Western Australia,easter,2027,2027-09-25,2027-10-10,false,2026-12-17
+AU,Australia,2027,AU-WA,Western Australia,summer,2027,2027-12-17,2028-02-01,false,2026-12-17
+AU,Australia,2027,AU-SA,South Australia,autumn,2027,2027-04-10,2027-04-25,false,2026-12-17
+AU,Australia,2027,AU-SA,South Australia,winter,2027,2027-07-03,2027-07-18,false,2026-12-17
+AU,Australia,2027,AU-SA,South Australia,easter,2027,2027-09-25,2027-10-10,false,2026-12-17
+AU,Australia,2027,AU-SA,South Australia,summer,2027,2027-12-11,2028-01-30,false,2026-12-17
+AU,Australia,2027,AU-TAS,Tasmania,autumn,2027,2027-04-10,2027-04-25,false,2026-12-17
+AU,Australia,2027,AU-TAS,Tasmania,winter,2027,2027-07-03,2027-07-18,false,2026-12-17
+AU,Australia,2027,AU-TAS,Tasmania,easter,2027,2027-09-25,2027-10-10,false,2026-12-17
+AU,Australia,2027,AU-TAS,Tasmania,summer,2027,2027-12-17,2028-02-09,false,2026-12-17
+AU,Australia,2027,AU-ACT,Australian Capital Territory,autumn,2027,2027-04-10,2027-04-27,false,2026-12-17
+AU,Australia,2027,AU-ACT,Australian Capital Territory,winter,2027,2027-07-03,2027-07-19,false,2026-12-17
+AU,Australia,2027,AU-ACT,Australian Capital Territory,easter,2027,2027-09-25,2027-10-11,false,2026-12-17
+AU,Australia,2027,AU-ACT,Australian Capital Territory,summer,2027,2027-12-18,2028-02-08,false,2026-12-17
+AU,Australia,2027,AU-NT,Northern Territory,autumn,2027,2027-04-03,2027-04-12,false,2026-12-17
+AU,Australia,2027,AU-NT,Northern Territory,winter,2027,2027-06-19,2027-07-12,false,2026-12-17
+AU,Australia,2027,AU-NT,Northern Territory,easter,2027,2027-09-18,2027-10-04,false,2026-12-17
+AU,Australia,2027,AU-NT,Northern Territory,summer,2027,2027-12-10,2028-01-24,false,2026-12-17
+NZ,New Zealand,2026,NZ,New Zealand,autumn,2026,2026-04-03,2026-04-19,false,2026-12-17
+NZ,New Zealand,2026,NZ,New Zealand,winter,2026,2026-07-04,2026-07-19,false,2026-12-17
+NZ,New Zealand,2026,NZ,New Zealand,easter,2026,2026-09-26,2026-10-11,false,2026-12-17
+NZ,New Zealand,2026,NZ,New Zealand,summer,2026,2026-12-19,2027-01-27,false,2026-12-17
+NZ,New Zealand,2027,NZ,New Zealand,autumn,2027,2027-04-10,2027-04-26,false,2026-12-17
+NZ,New Zealand,2027,NZ,New Zealand,winter,2027,2027-07-03,2027-07-18,false,2026-12-17
+NZ,New Zealand,2027,NZ,New Zealand,easter,2027,2027-09-25,2027-10-10,false,2026-12-17
+NZ,New Zealand,2027,NZ,New Zealand,summer,2027,2027-12-18,2028-01-30,false,2026-12-17
+NZ,New Zealand,2028,NZ,New Zealand,autumn,2028,2028-04-14,2028-04-30,false,2026-12-17
+NZ,New Zealand,2028,NZ,New Zealand,winter,2028,2028-07-08,2028-07-23,false,2026-12-17
+NZ,New Zealand,2028,NZ,New Zealand,easter,2028,2028-09-30,2028-10-15,false,2026-12-17
